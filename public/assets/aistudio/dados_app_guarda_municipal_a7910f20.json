@@ -1,0 +1,6290 @@
+{
+ "cargo": "Guarda Municipal de Itaitinga",
+ "edital": "03/2026",
+ "materias": [
+  {
+   "nome": "Conhecimentos Específicos",
+   "questoes": 20,
+   "peso": 2,
+   "minimoAcertos": 10
+  },
+  {
+   "nome": "Língua Portuguesa",
+   "questoes": 15,
+   "peso": 1,
+   "minimoAcertos": 8
+  },
+  {
+   "nome": "Raciocínio Lógico",
+   "questoes": 5,
+   "peso": 1,
+   "minimoAcertos": 3
+  },
+  {
+   "nome": "Informática",
+   "questoes": 5,
+   "peso": 1,
+   "minimoAcertos": 3
+  },
+  {
+   "nome": "Itaitinga",
+   "questoes": 5,
+   "peso": 1,
+   "minimoAcertos": 3
+  }
+ ],
+ "cronograma": [
+  {
+   "dia": 1,
+   "especificos": "CF arts. 1º a 4º e art. 5º",
+   "portugues": "Interpretação de texto",
+   "outra": "Lógica: porcentagem e razões",
+   "simulado": null
+  },
+  {
+   "dia": 2,
+   "especificos": "CF arts. 6º a 11",
+   "portugues": "Interpretação de texto",
+   "outra": "Informática: hardware e software e unidades de informação (KB, MB, GB)",
+   "simulado": null
+  },
+  {
+   "dia": 3,
+   "especificos": "CF arts. 14 a 16 + questões dos arts. 1º a 16",
+   "portugues": "Classes de palavras",
+   "outra": "Itaitinga: história e emancipação",
+   "simulado": 1
+  },
+  {
+   "dia": 4,
+   "especificos": "CF arts. 18 a 31",
+   "portugues": "Classes de palavras",
+   "outra": "Lógica: proporção e divisão proporcional",
+   "simulado": null
+  },
+  {
+   "dia": 5,
+   "especificos": "CF arts. 37 a 41 e 144",
+   "portugues": "Pronomes",
+   "outra": "Informática: Windows 11, Linux e arquivos",
+   "simulado": null
+  },
+  {
+   "dia": 6,
+   "especificos": "CF arts. 182, 183, 226 a 230 e Direitos Humanos",
+   "portugues": "Verbos e vozes verbais",
+   "outra": "Itaitinga: geografia e municípios vizinhos",
+   "simulado": null
+  },
+  {
+   "dia": 7,
+   "especificos": "Lei 13.022/2014 (Guardas)",
+   "portugues": "Revisão da semana",
+   "outra": "Revisão da semana",
+   "simulado": 2
+  },
+  {
+   "dia": 8,
+   "especificos": "Dir. Administrativo: conceitos, princípios e poderes",
+   "portugues": "Concordância verbal",
+   "outra": "Lógica: proposições e tabela-verdade",
+   "simulado": null
+  },
+  {
+   "dia": 9,
+   "especificos": "Ato administrativo e prescrição",
+   "portugues": "Concordância nominal",
+   "outra": "Informática: Word e Writer",
+   "simulado": null
+  },
+  {
+   "dia": 10,
+   "especificos": "Código Penal arts. 13 a 25",
+   "portugues": "Regência verbal",
+   "outra": "Itaitinga: Lei Orgânica",
+   "simulado": 3
+  },
+  {
+   "dia": 11,
+   "especificos": "CP arts. 121 a 154-B (contra a pessoa)",
+   "portugues": "Regência nominal",
+   "outra": "Lógica: equivalências e diagramas",
+   "simulado": null
+  },
+  {
+   "dia": 12,
+   "especificos": "CP arts. 155 a 169 (contra o patrimônio)",
+   "portugues": "Crase",
+   "outra": "Informática: Excel e Calc",
+   "simulado": null
+  },
+  {
+   "dia": 13,
+   "especificos": "CP arts. 170 a 183 + questões",
+   "portugues": "Crase",
+   "outra": "Itaitinga: administração municipal",
+   "simulado": null
+  },
+  {
+   "dia": 14,
+   "especificos": "CP arts. 213 a 218-C",
+   "portugues": "Revisão da semana",
+   "outra": "Revisão da semana",
+   "simulado": 4
+  },
+  {
+   "dia": 15,
+   "especificos": "CP arts. 289 a 311 (fé pública)",
+   "portugues": "Pontuação",
+   "outra": "Lógica: conjuntos, MDC e MMC e divisibilidade",
+   "simulado": null
+  },
+  {
+   "dia": 16,
+   "especificos": "CP arts. 312 a 337-A (administração pública)",
+   "portugues": "Pontuação",
+   "outra": "Informática: apresentações e segurança",
+   "simulado": null
+  },
+  {
+   "dia": 17,
+   "especificos": "CPP arts. 4º a 23 (inquérito)",
+   "portugues": "Acentuação",
+   "outra": "Itaitinga: Estatuto dos Servidores",
+   "simulado": 5
+  },
+  {
+   "dia": 18,
+   "especificos": "CPP arts. 155 a 184 (provas)",
+   "portugues": "Ortografia",
+   "outra": "Lógica: sequências, PA e PG",
+   "simulado": null
+  },
+  {
+   "dia": 19,
+   "especificos": "CPP arts. 240 a 250 (busca e apreensão)",
+   "portugues": "Colocação pronominal",
+   "outra": "Informática: malwares, phishing e dados",
+   "simulado": null
+  },
+  {
+   "dia": 20,
+   "especificos": "CPP arts. 282 a 310 (prisão e cautelares)",
+   "portugues": "Sinônimos, antônimos e parônimos",
+   "outra": "Lógica: equações e médias",
+   "simulado": null
+  },
+  {
+   "dia": 21,
+   "especificos": "Maria da Penha e Estatuto do Desarmamento",
+   "portugues": "Revisão da semana",
+   "outra": "Revisão da semana",
+   "simulado": 6
+  },
+  {
+   "dia": 22,
+   "especificos": "Lei de Drogas",
+   "portugues": "Sentido próprio e figurado",
+   "outra": "Lógica: contagem e combinações",
+   "simulado": null
+  },
+  {
+   "dia": 23,
+   "especificos": "ECA",
+   "portugues": "Questões IDIB",
+   "outra": "Informática: internet, navegadores e e-mail",
+   "simulado": null
+  },
+  {
+   "dia": 24,
+   "especificos": "Abuso de Autoridade e Lei 7.716",
+   "portugues": "Questões IDIB",
+   "outra": "Lógica: probabilidade",
+   "simulado": 7
+  },
+  {
+   "dia": 25,
+   "especificos": "Crimes ambientais (Lei 9.605)",
+   "portugues": "Questões IDIB",
+   "outra": "Informática: nuvem e videoconferência",
+   "simulado": null
+  },
+  {
+   "dia": 26,
+   "especificos": "Código de Trânsito: infrações e crimes",
+   "portugues": "Questões IDIB",
+   "outra": "Lógica: geometria, medidas e calendários e numeração",
+   "simulado": null
+  },
+  {
+   "dia": 27,
+   "especificos": "Ética profissional e Lei 386/2010",
+   "portugues": "Questões IDIB",
+   "outra": "Itaitinga: economia e datas comemorativas",
+   "simulado": null
+  },
+  {
+   "dia": 28,
+   "especificos": "Revisão dos erros de específicos",
+   "portugues": "Revisão dos erros",
+   "outra": "Revisão dos erros",
+   "simulado": 8
+  },
+  {
+   "dia": 29,
+   "especificos": "Revisão: Constituição, Lei 13.022 e Código Penal",
+   "portugues": "Revisão dos erros",
+   "outra": "Revisão dos erros",
+   "simulado": null
+  },
+  {
+   "dia": 30,
+   "especificos": "Revisão: Processo Penal e leis especiais",
+   "portugues": "Revisão dos erros",
+   "outra": "Revisão dos erros",
+   "simulado": null
+  }
+ ],
+ "simulados": [
+  {
+   "id": 1,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A praça do bairro voltou a ter movimento depois que moradores e guardas passaram a cuidar dela juntos. A iluminação ajudou, mas foi a presença constante das pessoas que afastou o medo.”",
+     "enunciado": "A ideia principal do texto é que",
+     "alternativas": [
+      "os guardas substituíram os moradores",
+      "a praça deve ser fechada à noite",
+      "a iluminação, sozinha, resolveu o problema",
+      "o medo aumentou com o movimento",
+      "a convivência e o cuidado conjunto devolveram segurança à praça"
+     ],
+     "correta": 4,
+     "comentario": "O texto dá mais peso à presença das pessoas do que à luz."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A praça do bairro voltou a ter movimento depois que moradores e guardas passaram a cuidar dela juntos. A iluminação ajudou, mas foi a presença constante das pessoas que afastou o medo.”",
+     "enunciado": "No texto, a palavra “mas” indica",
+     "alternativas": [
+      "oposição ou contraste",
+      "condição",
+      "conclusão",
+      "finalidade",
+      "causa"
+     ],
+     "correta": 0,
+     "comentario": "“Mas” é conjunção adversativa."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A praça do bairro voltou a ter movimento depois que moradores e guardas passaram a cuidar dela juntos. A iluminação ajudou, mas foi a presença constante das pessoas que afastou o medo.”",
+     "enunciado": "Em “cuidar dela juntos”, o termo “dela” retoma",
+     "alternativas": [
+      "a iluminação",
+      "a presença",
+      "a guarda",
+      "a população",
+      "a praça"
+     ],
+     "correta": 4,
+     "comentario": "“Dela” é de + ela (a praça)."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a frase com concordância correta.",
+     "alternativas": [
+      "Houveram muitos problemas no evento.",
+      "Houve muitos problemas no evento.",
+      "A maioria chegaram todos cedo.",
+      "Fazem dois anos que trabalho aqui.",
+      "Segue anexo as fotos."
+     ],
+     "correta": 1,
+     "comentario": "“Haver” no sentido de existir é impessoal."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O uso da crase está correto em",
+     "alternativas": [
+      "O guarda dirigiu-se à escola.",
+      "Fui à um curso.",
+      "Ele começou à correr.",
+      "Entreguei o relatório à ele.",
+      "Andamos à cavalo."
+     ],
+     "correta": 0,
+     "comentario": "Dirigir-se a + a escola."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Quanto à regência, está de acordo com a norma-padrão",
+     "alternativas": [
+      "Cheguei no trabalho cedo.",
+      "O cidadão obedeceu o sinal.",
+      "Assisti o jogo ontem, como espectador.",
+      "O cidadão obedeceu ao sinal.",
+      "Prefiro ler do que correr."
+     ],
+     "correta": 3,
+     "comentario": "Obedecer exige a preposição “a”."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a colocação pronominal correta.",
+     "alternativas": [
+      "Jamais esquecerei-me disso.",
+      "Não me avisaram da reunião.",
+      "Me avisaram da reunião.",
+      "Quem avisou-me foi ele.",
+      "Não avisaram-me da reunião."
+     ],
+     "correta": 1,
+     "comentario": "Palavras negativas atraem o pronome."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a palavra acentuada por ser proparoxítona.",
+     "alternativas": [
+      "café",
+      "público",
+      "também",
+      "fácil",
+      "herói"
+     ],
+     "correta": 1,
+     "comentario": "Todas as proparoxítonas são acentuadas."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Na voz passiva analítica, “O guarda abordou o suspeito” fica",
+     "alternativas": [
+      "O guarda foi abordado pelo suspeito.",
+      "Abordou-se o guarda.",
+      "O guarda tinha abordado o suspeito.",
+      "O suspeito foi abordado pelo guarda.",
+      "O suspeito abordou o guarda."
+     ],
+     "correta": 3,
+     "comentario": "O objeto passa a sujeito."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A vírgula está empregada corretamente em",
+     "alternativas": [
+      "Os moradores e, os guardas saíram.",
+      "O guarda registrou, a ocorrência.",
+      "A equipe chegou ao, local.",
+      "O guarda, registrou a ocorrência.",
+      "Quando chegou, o guarda registrou a ocorrência."
+     ],
+     "correta": 4,
+     "comentario": "Separa a oração adverbial antecipada."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale o par de parônimos.",
+     "alternativas": [
+      "casa e lar",
+      "feliz e alegre",
+      "descrição e discrição",
+      "bom e mau",
+      "alto e baixo"
+     ],
+     "correta": 2,
+     "comentario": "Parônimos têm grafia e som parecidos."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há sentido figurado em",
+     "alternativas": [
+      "A rua foi asfaltada.",
+      "A pedra caiu na rua.",
+      "O coração bombeia sangue.",
+      "Ele tem um coração de pedra.",
+      "O guarda chegou às oito."
+     ],
+     "correta": 3,
+     "comentario": "A expressão significa insensibilidade."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Os novos guardas atuaram rapidamente”, a palavra “rapidamente” é",
+     "alternativas": [
+      "advérbio",
+      "conjunção",
+      "substantivo",
+      "preposição",
+      "adjetivo"
+     ],
+     "correta": 0,
+     "comentario": "Modifica o verbo."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está grafada corretamente",
+     "alternativas": [
+      "excessão",
+      "previlégio",
+      "ancioso",
+      "exceção",
+      "paralizar"
+     ],
+     "correta": 3,
+     "comentario": "As demais: privilégio, paralisar, ansioso."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Embora chovesse, a ronda continuou”, a primeira oração expressa",
+     "alternativas": [
+      "concessão",
+      "causa",
+      "consequência",
+      "comparação",
+      "finalidade"
+     ],
+     "correta": 0,
+     "comentario": "“Embora” introduz concessão."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga foi criada como município em",
+     "alternativas": [
+      "1963",
+      "1992",
+      "1987",
+      "2001",
+      "1983"
+     ],
+     "correta": 1,
+     "comentario": "Criada por lei estadual em 1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga foi desmembrada de",
+     "alternativas": [
+      "Maranguape",
+      "Aquiraz",
+      "Horizonte",
+      "Eusébio",
+      "Pacatuba"
+     ],
+     "correta": 4,
+     "comentario": "Segundo o IBGE, os distritos vieram de Pacatuba."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O antigo nome ligado a Itaitinga é",
+     "alternativas": [
+      "Itatira",
+      "Itaiçaba",
+      "Itapó",
+      "Itarema",
+      "Itapiúna"
+     ],
+     "correta": 2,
+     "comentario": "O IBGE registra “Itaitinga (ex-Itapó)”."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga integra",
+     "alternativas": [
+      "o Cariri",
+      "a Região Metropolitana de Fortaleza",
+      "o Sertão Central",
+      "a Região Norte, de Sobral",
+      "o Vale do Jaguaribe"
+     ],
+     "correta": 1,
+     "comentario": "Faz parte da RMF."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Segundo o IPECE, o nome Itaitinga, de origem tupi, significa",
+     "alternativas": [
+      "água corrente",
+      "lugar de muitas árvores",
+      "rio das garças",
+      "pedra de cor branca",
+      "serra azul"
+     ],
+     "correta": 3,
+     "comentario": "Consta no Perfil Municipal do IPECE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Um salário de R$ 2.000 teve aumento de 15%. O novo valor é",
+     "alternativas": [
+      "R$ 2.015",
+      "R$ 2.400",
+      "R$ 2.300",
+      "R$ 2.150",
+      "R$ 2.350"
+     ],
+     "correta": 2,
+     "comentario": "15% de 2.000 = 300."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A negação de “Todos os guardas estão de plantão” é",
+     "alternativas": [
+      "Todos os guardas estão de folga.",
+      "Algum guarda está de plantão.",
+      "Algum guarda não está de plantão.",
+      "Nenhum guarda está de plantão.",
+      "Só um guarda está de plantão."
+     ],
+     "correta": 2,
+     "comentario": "Nega-se “todo” com “algum não”."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O próximo número de 3, 6, 12, 24 é",
+     "alternativas": [
+      "30",
+      "96",
+      "36",
+      "42",
+      "48"
+     ],
+     "correta": 4,
+     "comentario": "Cada termo dobra."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Se 4 agentes fazem uma tarefa em 6 horas, 8 agentes, no mesmo ritmo, fazem em",
+     "alternativas": [
+      "12 horas",
+      "2 horas",
+      "3 horas",
+      "4 horas",
+      "8 horas"
+     ],
+     "correta": 2,
+     "comentario": "Grandezas inversamente proporcionais."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A probabilidade de obter número par no lançamento de um dado comum é",
+     "alternativas": [
+      "2/3",
+      "1/6",
+      "1/4",
+      "1/3",
+      "1/2"
+     ],
+     "correta": 4,
+     "comentario": "São 3 pares em 6 faces."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Windows, o atalho para copiar um item é",
+     "alternativas": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + C",
+      "Ctrl + P"
+     ],
+     "correta": 3,
+     "comentario": "V cola e X recorta."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Excel, para somar as células de A1 até A5 usa-se",
+     "alternativas": [
+      "=SOMA(A1;A5)",
+      "=A1:A5",
+      "=CONT.NÚM(A1:A5)",
+      "=SOMA(A1:A5)",
+      "=MÉDIA(A1:A5)"
+     ],
+     "correta": 3,
+     "comentario": "Os dois-pontos indicam intervalo."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Ocultar destinatários em um e-mail é função do campo",
+     "alternativas": [
+      "CC",
+      "CCO",
+      "Assunto",
+      "Para",
+      "Anexo"
+     ],
+     "correta": 1,
+     "comentario": "Cópia oculta."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Golpe por mensagem falsa que tenta obter senhas chama-se",
+     "alternativas": [
+      "phishing",
+      "download",
+      "cache",
+      "backup",
+      "firewall"
+     ],
+     "correta": 0,
+     "comentario": "É engenharia social."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Qual é uma extensão de arquivo de imagem?",
+     "alternativas": [
+      ".mp3",
+      ".exe",
+      ".png",
+      ".docx",
+      ".xlsx"
+     ],
+     "correta": 2,
+     "comentario": "PNG é formato de imagem."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É princípio expresso no art. 37 da Constituição",
+     "alternativas": [
+      "autotutela",
+      "impessoalidade",
+      "continuidade",
+      "razoabilidade",
+      "proporcionalidade"
+     ],
+     "correta": 1,
+     "comentario": "LIMPE."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Um ato administrativo ilegal deve ser",
+     "alternativas": [
+      "anulado",
+      "revogado",
+      "mantido até o fim do prazo",
+      "ratificado sem análise",
+      "convalidado sempre"
+     ],
+     "correta": 0,
+     "comentario": "Revogação é para ato legal inconveniente."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É fundamento da República (art. 1º)",
+     "alternativas": [
+      "a autodeterminação dos povos",
+      "a não intervenção",
+      "a independência nacional",
+      "a erradicação da pobreza",
+      "a dignidade da pessoa humana"
+     ],
+     "correta": 4,
+     "comentario": "Erradicar a pobreza é objetivo (art. 3º)."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Pela Constituição, a casa pode ser invadida sem consentimento, à noite, em caso de",
+     "alternativas": [
+      "ordem judicial",
+      "flagrante delito",
+      "ordem do delegado",
+      "ordem do prefeito",
+      "denúncia anônima, por si só"
+     ],
+     "correta": 1,
+     "comentario": "Por ordem judicial, só durante o dia."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Segundo o art. 144, § 8º, os Municípios podem constituir guardas para proteger",
+     "alternativas": [
+      "os presídios federais",
+      "as fronteiras",
+      "seus bens, serviços e instalações",
+      "os portos e aeroportos",
+      "as rodovias federais"
+     ],
+     "correta": 2,
+     "comentario": "Texto constitucional."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O servidor nomeado por concurso para cargo efetivo adquire estabilidade após",
+     "alternativas": [
+      "três anos de efetivo exercício",
+      "um ano",
+      "dois anos",
+      "cinco anos",
+      "dez anos"
+     ],
+     "correta": 0,
+     "comentario": "Art. 41, com avaliação de desempenho."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É característica dos Direitos Humanos",
+     "alternativas": [
+      "a alienabilidade",
+      "a exclusividade para nacionais",
+      "a universalidade",
+      "a prescrição pelo desuso",
+      "a renúncia definitiva"
+     ],
+     "correta": 2,
+     "comentario": "Valem para todas as pessoas."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Age em legítima defesa quem, usando moderadamente os meios necessários,",
+     "alternativas": [
+      "age por perigo futuro incerto",
+      "reage a ordem legal",
+      "pune um suspeito",
+      "repele injusta agressão, atual ou iminente",
+      "vinga agressão passada"
+     ],
+     "correta": 3,
+     "comentario": "Art. 25 do CP."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Subtrair coisa alheia móvel mediante violência à pessoa é",
+     "alternativas": [
+      "extorsão indireta",
+      "receptação",
+      "roubo",
+      "estelionato",
+      "furto"
+     ],
+     "correta": 2,
+     "comentario": "Art. 157."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O funcionário que exige vantagem indevida em razão da função comete",
+     "alternativas": [
+      "concussão",
+      "peculato",
+      "corrupção ativa",
+      "desacato",
+      "prevaricação"
+     ],
+     "correta": 0,
+     "comentario": "Art. 316: o verbo é “exigir”."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Sobre o flagrante, é correto que",
+     "alternativas": [
+      "depende de mandado",
+      "só vale durante o dia",
+      "qualquer pessoa pode prender quem esteja em flagrante",
+      "a guarda é proibida de prender",
+      "só o delegado pode prender"
+     ],
+     "correta": 2,
+     "comentario": "Art. 301 do CPP."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O inquérito policial tem natureza",
+     "alternativas": [
+      "legislativa",
+      "de sentença condenatória",
+      "de ação penal",
+      "administrativa e informativa",
+      "judicial"
+     ],
+     "correta": 3,
+     "comentario": "Reúne elementos para a ação penal."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 13.022/2014 estabelece como princípio das Guardas",
+     "alternativas": [
+      "o sigilo de todas as ações",
+      "o patrulhamento preventivo",
+      "a subordinação ao Exército",
+      "a investigação criminal como função principal",
+      "o uso ilimitado da força"
+     ],
+     "correta": 1,
+     "comentario": "Art. 3º."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "São formas de violência previstas na Lei Maria da Penha, além da física e psicológica",
+     "alternativas": [
+      "apenas moral",
+      "política e ambiental",
+      "trabalhista e fiscal",
+      "apenas sexual",
+      "sexual, patrimonial e moral"
+     ],
+     "correta": 4,
+     "comentario": "Art. 7º."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Para o ECA, é criança a pessoa com",
+     "alternativas": [
+      "até 14 anos completos",
+      "até 10 anos",
+      "até 18 anos",
+      "até 16 anos",
+      "até 12 anos incompletos"
+     ],
+     "correta": 4,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Na Lei 11.343/2006, o art. 33 trata do crime de",
+     "alternativas": [
+      "porte para consumo",
+      "associação para o tráfico",
+      "uso de documento falso",
+      "tráfico de drogas",
+      "condução sob efeito de drogas"
+     ],
+     "correta": 3,
+     "comentario": "O art. 28 trata do consumo."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Pela Lei 13.869/2019, o abuso de autoridade exige finalidade específica, como",
+     "alternativas": [
+      "proteger o patrimônio",
+      "prejudicar outrem ou beneficiar a si mesmo",
+      "atender ordem legal",
+      "cumprir o dever com zelo",
+      "evitar um crime"
+     ],
+     "correta": 1,
+     "comentario": "Art. 1º, § 1º."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A injúria em razão de raça, cor, etnia ou procedência nacional está prevista",
+     "alternativas": [
+      "na Lei 7.716/1989",
+      "no Estatuto do Desarmamento",
+      "na Lei 9.605/1998",
+      "na Lei de Drogas",
+      "na Lei 13.022/2014"
+     ],
+     "correta": 0,
+     "comentario": "Incluída em 2023."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Pichar edificação urbana é conduta tratada",
+     "alternativas": [
+      "na Lei 7.716/1989",
+      "na Lei 11.340/2006",
+      "na Lei 10.826/2003",
+      "na Lei 11.343/2006",
+      "na Lei 9.605/1998"
+     ],
+     "correta": 4,
+     "comentario": "Art. 65."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Diante de colega que sofre discriminação no trabalho, a postura ética é",
+     "alternativas": [
+      "apoiar a vítima e comunicar pelos canais adequados",
+      "divulgar o caso em redes sociais",
+      "revidar com ofensas",
+      "ignorar o fato",
+      "participar para evitar conflito"
+     ],
+     "correta": 0,
+     "comentario": "Respeito à diversidade."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Muitos acreditam que segurança depende apenas de viaturas. Contudo, ruas iluminadas, escolas abertas e vizinhos que se conhecem também previnem a violência.”",
+     "enunciado": "Segundo o texto, a segurança",
+     "alternativas": [
+      "é responsabilidade só dos vizinhos",
+      "depende somente de viaturas",
+      "piora quando as escolas abrem",
+      "não tem relação com a iluminação",
+      "depende também de fatores além das viaturas"
+     ],
+     "correta": 4,
+     "comentario": "O texto amplia a noção de prevenção."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Muitos acreditam que segurança depende apenas de viaturas. Contudo, ruas iluminadas, escolas abertas e vizinhos que se conhecem também previnem a violência.”",
+     "enunciado": "A palavra “Contudo” pode ser substituída, sem mudar o sentido, por",
+     "alternativas": [
+      "No entanto",
+      "Porque",
+      "Além disso",
+      "Caso",
+      "Portanto"
+     ],
+     "correta": 0,
+     "comentario": "Ambas exprimem contraste."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Muitos acreditam que segurança depende apenas de viaturas. Contudo, ruas iluminadas, escolas abertas e vizinhos que se conhecem também previnem a violência.”",
+     "enunciado": "Em “vizinhos que se conhecem”, o “que” é",
+     "alternativas": [
+      "preposição",
+      "pronome relativo",
+      "advérbio",
+      "conjunção integrante",
+      "interjeição"
+     ],
+     "correta": 1,
+     "comentario": "Retoma “vizinhos”."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância nominal correta.",
+     "alternativas": [
+      "Ela mesmo fez o relatório.",
+      "Seguem anexo os documentos.",
+      "É proibido a entrada de estranhos.",
+      "Há menas pessoas hoje.",
+      "É proibida a entrada de estranhos."
+     ],
+     "correta": 4,
+     "comentario": "Com artigo, o adjetivo concorda."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase é obrigatória em",
+     "alternativas": [
+      "Ficaram cara a cara.",
+      "Voltou a pé.",
+      "A reunião começa às nove horas.",
+      "Começou a chover.",
+      "Dei o aviso a ele."
+     ],
+     "correta": 2,
+     "comentario": "Indicação de horas."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a frase correta quanto à regência.",
+     "alternativas": [
+      "O guarda aspirava o cargo de inspetor.",
+      "Ele se esqueceu o documento.",
+      "Paguei o médico ontem.",
+      "Todos obedeceram o regulamento.",
+      "O guarda aspirava ao cargo de inspetor."
+     ],
+     "correta": 4,
+     "comentario": "“Aspirar” no sentido de desejar pede “a”."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há ênclise correta em",
+     "alternativas": [
+      "Quando chamaram-me, fui.",
+      "Entregaram-me o documento.",
+      "Não entregaram-me o documento.",
+      "Alguém chamou-me e nunca procurou-me.",
+      "Que Deus ajude-o."
+     ],
+     "correta": 1,
+     "comentario": "Início de frase sem palavra atrativa."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a palavra oxítona acentuada corretamente.",
+     "alternativas": [
+      "cajú",
+      "ítem",
+      "rúbrica",
+      "também",
+      "gratuíto"
+     ],
+     "correta": 3,
+     "comentario": "“Também” é oxítona terminada em -em."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Na frase “Vendem-se casas”, o sujeito é",
+     "alternativas": [
+      "casas",
+      "se",
+      "inexistente",
+      "vendem",
+      "indeterminado"
+     ],
+     "correta": 0,
+     "comentario": "Voz passiva sintética."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A vírgula separa um vocativo em",
+     "alternativas": [
+      "Comprou arroz, feijão e café.",
+      "Senhores, aguardem na fila.",
+      "Chegou cedo, mas saiu tarde.",
+      "Ontem, choveu.",
+      "Fortaleza, capital do Ceará, é grande."
+     ],
+     "correta": 1,
+     "comentario": "“Senhores” é o chamado."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É sinônimo de “ratificar”",
+     "alternativas": [
+      "negar",
+      "adiar",
+      "corrigir",
+      "confirmar",
+      "anular"
+     ],
+     "correta": 3,
+     "comentario": "“Retificar” é o parônimo que significa corrigir."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “A notícia caiu como uma bomba”, o sentido é",
+     "alternativas": [
+      "próprio",
+      "literal e técnico",
+      "figurado",
+      "denotativo",
+      "matemático"
+     ],
+     "correta": 2,
+     "comentario": "Indica grande impacto."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Ele falou sobre o bairro”, “sobre” indica",
+     "alternativas": [
+      "modo",
+      "causa",
+      "posição superior",
+      "tempo",
+      "assunto"
+     ],
+     "correta": 4,
+     "comentario": "Equivale a “a respeito de”."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está correta a grafia de",
+     "alternativas": [
+      "análise",
+      "atravez",
+      "analizar",
+      "concerteza",
+      "pesquizar"
+     ],
+     "correta": 0,
+     "comentario": "Analisar e análise são com s."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Se estudar, passará”, há ideia de",
+     "alternativas": [
+      "condição",
+      "concessão",
+      "comparação",
+      "oposição",
+      "causa"
+     ],
+     "correta": 0,
+     "comentario": "“Se” é condicional."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O ano de criação do município de Itaitinga é",
+     "alternativas": [
+      "1988",
+      "1996",
+      "1990",
+      "1992",
+      "1985"
+     ],
+     "correta": 3,
+     "comentario": "Criado em 1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O município de origem de Itaitinga é",
+     "alternativas": [
+      "Fortaleza",
+      "Pacatuba",
+      "Pacajus",
+      "Guaiúba",
+      "Maracanaú"
+     ],
+     "correta": 1,
+     "comentario": "Desmembrado de Pacatuba."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Faz limite com Itaitinga",
+     "alternativas": [
+      "Eusébio",
+      "Sobral",
+      "Caucaia",
+      "Aracati",
+      "Quixadá"
+     ],
+     "correta": 0,
+     "comentario": "Consta no perfil do IPECE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga foi formada a partir dos distritos de",
+     "alternativas": [
+      "Itapó e Gereraú",
+      "Tapera e Jacaúna",
+      "Pajuçara e Jereissati",
+      "Mondubim e Messejana",
+      "Caio Prado e Itans"
+     ],
+     "correta": 0,
+     "comentario": "Registro do IBGE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O gentílico geográfico do estado em que fica Itaitinga é",
+     "alternativas": [
+      "maranhense",
+      "paraibano",
+      "cearense",
+      "potiguar",
+      "piauiense"
+     ],
+     "correta": 2,
+     "comentario": "Itaitinga fica no Ceará."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "30% de 250 é",
+     "alternativas": [
+      "80",
+      "75",
+      "65",
+      "70",
+      "90"
+     ],
+     "correta": 1,
+     "comentario": "0,3 x 250."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A negação de “Algum portão está aberto” é",
+     "alternativas": [
+      "Algum portão está fechado.",
+      "Nenhum portão está aberto.",
+      "Há um só portão aberto.",
+      "Todo portão está aberto.",
+      "Algum portão não está aberto."
+     ],
+     "correta": 1,
+     "comentario": "Nega-se “algum” com “nenhum”."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Se p é verdadeira e q é falsa, é falsa a proposição",
+     "alternativas": [
+      "q então p",
+      "não q",
+      "p ou q",
+      "p então q",
+      "não (p e q)"
+     ],
+     "correta": 3,
+     "comentario": "V então F é falso."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A média de 6, 8 e 10 é",
+     "alternativas": [
+      "24",
+      "7",
+      "8",
+      "9",
+      "6"
+     ],
+     "correta": 2,
+     "comentario": "24 / 3."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O MDC de 12 e 18 é",
+     "alternativas": [
+      "2",
+      "12",
+      "3",
+      "36",
+      "6"
+     ],
+     "correta": 4,
+     "comentario": "Maior divisor comum."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "É um dispositivo de entrada",
+     "alternativas": [
+      "impressora",
+      "projetor",
+      "caixa de som",
+      "teclado",
+      "monitor"
+     ],
+     "correta": 3,
+     "comentario": "Envia dados ao computador."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "É um software livre",
+     "alternativas": [
+      "Microsoft Windows 11",
+      "Microsoft Outlook",
+      "Microsoft Word",
+      "Linux Ubuntu",
+      "Microsoft Excel"
+     ],
+     "correta": 3,
+     "comentario": "Código aberto."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "1 byte equivale a",
+     "alternativas": [
+      "10 bits",
+      "1.024 bits",
+      "2 bits",
+      "8 bits",
+      "4 bits"
+     ],
+     "correta": 3,
+     "comentario": "Definição."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Windows, Ctrl + Z serve para",
+     "alternativas": [
+      "salvar",
+      "selecionar tudo",
+      "imprimir",
+      "colar",
+      "desfazer"
+     ],
+     "correta": 4,
+     "comentario": "Desfaz a última ação."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "A lixeira do Windows permite",
+     "alternativas": [
+      "recuperar arquivos excluídos para ela",
+      "bloquear vírus",
+      "enviar e-mail",
+      "instalar programas",
+      "formatar o disco"
+     ],
+     "correta": 0,
+     "comentario": "Restauração de arquivos."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "São Poderes da União, independentes e harmônicos entre si",
+     "alternativas": [
+      "Legislativo e Executivo apenas",
+      "Executivo, Militar e Judiciário",
+      "Legislativo, Executivo e Judiciário",
+      "Executivo, Judiciário e Ministério Público",
+      "União, Estados e Municípios"
+     ],
+     "correta": 2,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É objetivo fundamental da República (art. 3º)",
+     "alternativas": [
+      "a cidadania",
+      "a soberania",
+      "o pluralismo político",
+      "a prevalência dos direitos humanos",
+      "construir uma sociedade livre, justa e solidária"
+     ],
+     "correta": 4,
+     "comentario": "Os demais são fundamentos ou princípios."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Segundo o art. 5º, XI, a casa é",
+     "alternativas": [
+      "bem público",
+      "local sem proteção",
+      "asilo inviolável do indivíduo",
+      "inviolável sem exceções",
+      "protegida só durante o dia contra flagrante"
+     ],
+     "correta": 2,
+     "comentario": "Há exceções previstas."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A manifestação do pensamento é livre, sendo vedado",
+     "alternativas": [
+      "o debate",
+      "a reunião pacífica",
+      "o anonimato",
+      "o voto",
+      "a crítica"
+     ],
+     "correta": 2,
+     "comentario": "Art. 5º, IV."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Para reunião pacífica em local aberto ao público exige-se",
+     "alternativas": [
+      "autorização do prefeito",
+      "autorização judicial",
+      "autorização policial por escrito",
+      "pagamento de taxa",
+      "prévio aviso à autoridade competente"
+     ],
+     "correta": 4,
+     "comentario": "Art. 5º, XVI."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O remédio para proteger a liberdade de locomoção é o",
+     "alternativas": [
+      "habeas corpus",
+      "mandado de injunção",
+      "habeas data",
+      "ação popular",
+      "mandado de segurança"
+     ],
+     "correta": 0,
+     "comentario": "Art. 5º, LXVIII."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O habeas data serve para",
+     "alternativas": [
+      "soltar preso",
+      "proteger o patrimônio público",
+      "suprir falta de norma",
+      "anular lei",
+      "conhecer ou retificar informações da própria pessoa"
+     ],
+     "correta": 4,
+     "comentario": "Art. 5º, LXXII."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É direito social (art. 6º)",
+     "alternativas": [
+      "a propriedade",
+      "a moradia",
+      "a herança",
+      "a liberdade de crença",
+      "o sigilo de correspondência"
+     ],
+     "correta": 1,
+     "comentario": "Os demais estão no art. 5º."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O voto é facultativo para",
+     "alternativas": [
+      "todos entre 18 e 70 anos",
+      "guardas municipais",
+      "maiores de 70 anos",
+      "quem tem 30 anos",
+      "servidores públicos"
+     ],
+     "correta": 2,
+     "comentario": "Art. 14, § 1º."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A idade mínima para vereador é",
+     "alternativas": [
+      "18 anos",
+      "21 anos",
+      "30 anos",
+      "35 anos",
+      "25 anos"
+     ],
+     "correta": 0,
+     "comentario": "Art. 14, § 3º."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Compete aos Municípios",
+     "alternativas": [
+      "emitir moeda",
+      "legislar privativamente sobre direito penal",
+      "declarar guerra",
+      "legislar sobre assuntos de interesse local",
+      "manter relações com outros países"
+     ],
+     "correta": 3,
+     "comentario": "Art. 30, I."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A fiscalização do Município é exercida pelo Legislativo mediante",
+     "alternativas": [
+      "controle militar",
+      "controle externo",
+      "controle da União apenas",
+      "sentença penal",
+      "plebiscito"
+     ],
+     "correta": 1,
+     "comentario": "Art. 31."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O ingresso em cargo efetivo depende, em regra, de",
+     "alternativas": [
+      "eleição",
+      "contrato verbal",
+      "sorteio",
+      "indicação política",
+      "concurso público"
+     ],
+     "correta": 4,
+     "comentario": "Art. 37, II."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O prazo de validade do concurso é de até",
+     "alternativas": [
+      "três anos, prorrogável duas vezes",
+      "dois anos, prorrogável uma vez por igual período",
+      "cinco anos",
+      "um ano, sem prorrogação",
+      "quatro anos, prorrogável"
+     ],
+     "correta": 1,
+     "comentario": "Art. 37, III."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O art. 144 trata a segurança pública como",
+     "alternativas": [
+      "atividade privada",
+      "atribuição só da União",
+      "dever do Estado e direito e responsabilidade de todos",
+      "serviço opcional",
+      "dever só dos Municípios"
+     ],
+     "correta": 2,
+     "comentario": "Texto do caput."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 13.022/2014 define as guardas como instituições de caráter",
+     "alternativas": [
+      "civil, uniformizadas e armadas conforme a lei",
+      "privado",
+      "temporário",
+      "judiciário",
+      "militar"
+     ],
+     "correta": 0,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É princípio mínimo de atuação das guardas (Lei 13.022)",
+     "alternativas": [
+      "hierarquia militar federal",
+      "proteção dos direitos humanos fundamentais",
+      "neutralidade diante de crimes",
+      "lucro",
+      "sigilo processual"
+     ],
+     "correta": 1,
+     "comentario": "Art. 3º, I."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Na política urbana, a usucapião do art. 183 exige área urbana de até",
+     "alternativas": [
+      "250 metros quadrados e 15 anos",
+      "50 metros quadrados e 1 ano",
+      "1 hectare e 5 anos",
+      "250 metros quadrados e 5 anos de posse",
+      "500 metros quadrados e 10 anos"
+     ],
+     "correta": 3,
+     "comentario": "Com moradia e sem outro imóvel."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É dever da família, da sociedade e do Estado assegurar à criança, com",
+     "alternativas": [
+      "caráter facultativo",
+      "preferência apenas escolar",
+      "condição de renda",
+      "absoluta prioridade",
+      "prioridade eventual"
+     ],
+     "correta": 3,
+     "comentario": "Art. 227."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Os direitos de primeira geração são, principalmente,",
+     "alternativas": [
+      "ambientais",
+      "de solidariedade",
+      "civis e políticos",
+      "ligados à informática",
+      "sociais e econômicos"
+     ],
+     "correta": 2,
+     "comentario": "Ligados à liberdade."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“O uniforme chama atenção, mas não garante respeito. O respeito nasce quando o cidadão percebe que foi ouvido e tratado com justiça.”",
+     "enunciado": "Conclui-se do texto que o respeito",
+     "alternativas": [
+      "vem do uniforme",
+      "exige uso de força",
+      "independe de justiça",
+      "depende da forma como o cidadão é tratado",
+      "é impossível de obter"
+     ],
+     "correta": 3,
+     "comentario": "Ideia central."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“O uniforme chama atenção, mas não garante respeito. O respeito nasce quando o cidadão percebe que foi ouvido e tratado com justiça.”",
+     "enunciado": "Em “que foi ouvido”, há voz",
+     "alternativas": [
+      "reflexiva",
+      "imperativa",
+      "passiva",
+      "recíproca",
+      "ativa"
+     ],
+     "correta": 2,
+     "comentario": "Verbo ser + particípio."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“O uniforme chama atenção, mas não garante respeito. O respeito nasce quando o cidadão percebe que foi ouvido e tratado com justiça.”",
+     "enunciado": "O termo “quando” expressa",
+     "alternativas": [
+      "tempo",
+      "oposição",
+      "concessão",
+      "finalidade",
+      "comparação"
+     ],
+     "correta": 0,
+     "comentario": "Conjunção temporal."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "Faz-se reparos aqui.",
+      "Existe muitas dúvidas.",
+      "Fazem-se reparos aqui.",
+      "Fazem cinco meses.",
+      "Nós vai à ronda."
+     ],
+     "correta": 2,
+     "comentario": "Passiva sintética concorda com “reparos”."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O uso da crase é incorreto em",
+     "alternativas": [
+      "Fomos à praia.",
+      "Saiu à procura do documento.",
+      "Ele foi à pé.",
+      "Referiu-se à lei.",
+      "Chegou às três horas."
+     ],
+     "correta": 2,
+     "comentario": "“Pé” é masculino."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Prefiro” está corretamente empregado em",
+     "alternativas": [
+      "Prefiro antes a ronda que a sala.",
+      "Prefiro a ronda do que a sala.",
+      "Prefiro mais a ronda do que a sala.",
+      "Prefiro a ronda à sala.",
+      "Prefiro muito mais a ronda."
+     ],
+     "correta": 3,
+     "comentario": "Prefere-se uma coisa a outra."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há próclise obrigatória em",
+     "alternativas": [
+      "Ninguém me informou.",
+      "Retiro-me agora.",
+      "Informaram-me tudo.",
+      "Chamou-se a polícia.",
+      "Sente-se aqui."
+     ],
+     "correta": 0,
+     "comentario": "Pronome indefinido atrai."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É acentuada por ser paroxítona terminada em L",
+     "alternativas": [
+      "será",
+      "último",
+      "país",
+      "amável",
+      "café"
+     ],
+     "correta": 3,
+     "comentario": "Regra das paroxítonas."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale o sinônimo de “iminente”.",
+     "alternativas": [
+      "passado",
+      "prestes a acontecer",
+      "ilustre",
+      "improvável",
+      "distante"
+     ],
+     "correta": 1,
+     "comentario": "“Eminente” é ilustre."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A palavra “segundo” é numeral em",
+     "alternativas": [
+      "Ficou em segundo lugar.",
+      "Segundo o edital, haverá prova.",
+      "Segundo consta, saiu.",
+      "Segundo ele, está tudo bem.",
+      "Agirei segundo a lei."
+     ],
+     "correta": 0,
+     "comentario": "Indica ordem."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Os dois-pontos estão bem usados para",
+     "alternativas": [
+      "separar sujeito e verbo",
+      "introduzir uma enumeração",
+      "encerrar um parágrafo",
+      "indicar dúvida",
+      "separar artigo e nome"
+     ],
+     "correta": 1,
+     "comentario": "Uso clássico."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a grafia correta.",
+     "alternativas": [
+      "obsseção",
+      "obsessão",
+      "discursão",
+      "obssessão",
+      "obcessão"
+     ],
+     "correta": 1,
+     "comentario": "Obsessão com bs e ss."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Ela é muito dedicada”, “muito” é",
+     "alternativas": [
+      "substantivo",
+      "pronome",
+      "conjunção",
+      "advérbio",
+      "adjetivo"
+     ],
+     "correta": 3,
+     "comentario": "Intensifica o adjetivo."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há sentido próprio em",
+     "alternativas": [
+      "Ele é uma fera.",
+      "A faca cortou o pão.",
+      "O juiz cortou o mal pela raiz.",
+      "Choveram críticas.",
+      "A fala dele foi afiada."
+     ],
+     "correta": 1,
+     "comentario": "Sentido literal."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Ele chegou porque foi chamado.” A segunda oração indica",
+     "alternativas": [
+      "concessão",
+      "causa",
+      "tempo",
+      "finalidade",
+      "condição"
+     ],
+     "correta": 1,
+     "comentario": "“Porque” causal."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga passou a ser município na década de",
+     "alternativas": [
+      "2000",
+      "1960",
+      "1990",
+      "1980",
+      "1970"
+     ],
+     "correta": 2,
+     "comentario": "Criado em 1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "A palavra Itaitinga, segundo o IPECE, tem origem",
+     "alternativas": [
+      "africana",
+      "holandesa",
+      "tupi",
+      "francesa",
+      "latina"
+     ],
+     "correta": 2,
+     "comentario": "Perfil Municipal."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "A sigla RMF, que inclui Itaitinga, significa",
+     "alternativas": [
+      "Rede Municipal de Fiscalização",
+      "Região Médio Fortim",
+      "Região Metropolitana de Fortaleza",
+      "Regional de Municípios Federados",
+      "Reserva de Mata Fluvial"
+     ],
+     "correta": 2,
+     "comentario": "Divisão regional."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Além de Eusébio, faz limite com Itaitinga",
+     "alternativas": [
+      "Crato",
+      "Iguatu",
+      "Russas",
+      "Aquiraz",
+      "Sobral"
+     ],
+     "correta": 3,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O antigo distrito que se associa ao nome anterior do município é",
+     "alternativas": [
+      "Jurema",
+      "Sítios Novos",
+      "Antônio Diogo",
+      "Pecém",
+      "Itapó"
+     ],
+     "correta": 4,
+     "comentario": "Itaitinga (ex-Itapó)."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Um produto de R$ 80 com desconto de 25% custa",
+     "alternativas": [
+      "R$ 60",
+      "R$ 65",
+      "R$ 20",
+      "R$ 55",
+      "R$ 75"
+     ],
+     "correta": 0,
+     "comentario": "80 - 20."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A equivalente a “Se chove, então a rua molha” é",
+     "alternativas": [
+      "Chove ou a rua molha.",
+      "Se a rua molha, então chove.",
+      "Chove e a rua não molha.",
+      "Se não chove, então a rua não molha.",
+      "Se a rua não molha, então não chove."
+     ],
+     "correta": 4,
+     "comentario": "Contrapositiva."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A solução de 3x - 6 = 12 é",
+     "alternativas": [
+      "9",
+      "18",
+      "4",
+      "2",
+      "6"
+     ],
+     "correta": 4,
+     "comentario": "3x = 18."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O perímetro de um retângulo de 5 m por 3 m é",
+     "alternativas": [
+      "11 m",
+      "8 m",
+      "16 m",
+      "30 m",
+      "15 m"
+     ],
+     "correta": 2,
+     "comentario": "2 x (5 + 3)."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O MMC de 4 e 6 é",
+     "alternativas": [
+      "2",
+      "6",
+      "24",
+      "10",
+      "12"
+     ],
+     "correta": 4,
+     "comentario": "Menor múltiplo comum."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Writer ou Word, Ctrl + B (versão em inglês) ou Ctrl + N (Word em português) aplica",
+     "alternativas": [
+      "impressão",
+      "negrito",
+      "centralização",
+      "sublinhado",
+      "itálico"
+     ],
+     "correta": 1,
+     "comentario": "Atalho de negrito."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "A extensão padrão de documento do LibreOffice Writer é",
+     "alternativas": [
+      ".pdf",
+      ".docx",
+      ".ods",
+      ".odt",
+      ".odp"
+     ],
+     "correta": 3,
+     "comentario": "Formato OpenDocument."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Para manter o mesmo aspecto do documento ao enviar, é indicado exportar em",
+     "alternativas": [
+      "ZIP sem arquivo",
+      "MP4",
+      "PDF",
+      "TXT",
+      "EXE"
+     ],
+     "correta": 2,
+     "comentario": "Formato portátil."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Excel, $A$1 é uma referência",
+     "alternativas": [
+      "relativa",
+      "absoluta",
+      "externa",
+      "circular",
+      "de texto"
+     ],
+     "correta": 1,
+     "comentario": "Não muda ao copiar."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Cabeçalho de um documento é a área que",
+     "alternativas": [
+      "só aparece na capa digital",
+      "se repete no topo das páginas",
+      "lista os arquivos",
+      "fica no fim do texto",
+      "guarda as senhas"
+     ],
+     "correta": 1,
+     "comentario": "Elemento de página."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "São requisitos do ato administrativo",
+     "alternativas": [
+      "sujeito, voto e sanção",
+      "publicidade, lucro e prazo",
+      "legalidade, moralidade e eficiência",
+      "competência, finalidade, forma, motivo e objeto",
+      "autoexecutoriedade e imperatividade"
+     ],
+     "correta": 3,
+     "comentario": "Requisitos clássicos."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O atributo que faz o ato presumir-se válido até prova em contrário é a",
+     "alternativas": [
+      "tipicidade",
+      "presunção de legitimidade",
+      "imperatividade",
+      "discricionariedade",
+      "autoexecutoriedade"
+     ],
+     "correta": 1,
+     "comentario": "Definição."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A revogação de um ato decorre de",
+     "alternativas": [
+      "decurso de qualquer prazo",
+      "erro de digitação apenas",
+      "ilegalidade",
+      "conveniência e oportunidade",
+      "crime do particular"
+     ],
+     "correta": 3,
+     "comentario": "Ato válido é retirado."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Os efeitos da anulação, em regra,",
+     "alternativas": [
+      "retroagem à origem do ato",
+      "valem só para o futuro",
+      "dependem de eleição",
+      "não existem",
+      "suspendem a lei"
+     ],
+     "correta": 0,
+     "comentario": "Ex tunc."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O poder que permite aplicar sanções a servidores é o",
+     "alternativas": [
+      "disciplinar",
+      "jurisdicional",
+      "eleitoral",
+      "regulamentar",
+      "constituinte"
+     ],
+     "correta": 0,
+     "comentario": "Infrações funcionais."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O poder de polícia consiste em",
+     "alternativas": [
+      "julgar processos penais",
+      "criar leis complementares",
+      "comandar as Forças Armadas",
+      "investigar crimes apenas",
+      "limitar direitos e atividades em favor do interesse público"
+     ],
+     "correta": 4,
+     "comentario": "Conceito administrativo."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Quando o agente usa a competência para fim diverso, há",
+     "alternativas": [
+      "desvio de finalidade",
+      "convalidação",
+      "delegação",
+      "excesso de prazo",
+      "avocação"
+     ],
+     "correta": 0,
+     "comentario": "Espécie de abuso de poder."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É fonte do Direito Administrativo",
+     "alternativas": [
+      "a propaganda",
+      "a opinião anônima",
+      "o boato",
+      "o contrato verbal entre vizinhos",
+      "a lei"
+     ],
+     "correta": 4,
+     "comentario": "Fonte primária."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Publicar atos oficiais atende ao princípio da",
+     "alternativas": [
+      "especialidade",
+      "continuidade",
+      "hierarquia",
+      "autotutela",
+      "publicidade"
+     ],
+     "correta": 4,
+     "comentario": "Art. 37."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Administração pode rever os próprios atos em razão da",
+     "alternativas": [
+      "coisa julgada",
+      "imunidade",
+      "reserva de jurisdição",
+      "anterioridade",
+      "autotutela"
+     ],
+     "correta": 4,
+     "comentario": "Súmula 473 do STF."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Há dolo quando o agente",
+     "alternativas": [
+      "age por caso fortuito",
+      "é coagido fisicamente sem vontade",
+      "age apenas com imprudência",
+      "não prevê o imprevisível",
+      "quer o resultado ou assume o risco de produzi-lo"
+     ],
+     "correta": 4,
+     "comentario": "Art. 18, I."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Há crime culposo por",
+     "alternativas": [
+      "imprudência, negligência ou imperícia",
+      "má-fé declarada",
+      "assumir o risco",
+      "vontade direta",
+      "planejamento"
+     ],
+     "correta": 0,
+     "comentario": "Art. 18, II."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Há tentativa quando, iniciada a execução, o crime não se consuma",
+     "alternativas": [
+      "por arrependimento antes de agir",
+      "porque o fato é atípico",
+      "porque nem começou",
+      "por circunstâncias alheias à vontade do agente",
+      "porque o agente desiste voluntariamente"
+     ],
+     "correta": 3,
+     "comentario": "Art. 14, II."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Quem desiste voluntariamente de prosseguir na execução",
+     "alternativas": [
+      "fica sempre isento",
+      "responde pelo crime consumado",
+      "só responde pelos atos já praticados",
+      "tem a pena dobrada",
+      "responde por tentativa"
+     ],
+     "correta": 2,
+     "comentario": "Art. 15."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Não há crime quando o fato é praticado em",
+     "alternativas": [
+      "obediência a ordem claramente ilegal",
+      "emoção intensa",
+      "estado de necessidade",
+      "vingança",
+      "embriaguez voluntária"
+     ],
+     "correta": 2,
+     "comentario": "Art. 23."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É inimputável por idade o",
+     "alternativas": [
+      "maior de 70 anos",
+      "menor de 25 anos",
+      "jovem de 19 anos",
+      "menor de 18 anos",
+      "menor de 21 anos"
+     ],
+     "correta": 3,
+     "comentario": "Art. 27."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O erro sobre elemento do tipo",
+     "alternativas": [
+      "exclui sempre qualquer punição",
+      "exclui o dolo",
+      "aumenta a pena",
+      "transforma em contravenção",
+      "não tem efeito"
+     ],
+     "correta": 1,
+     "comentario": "Art. 20; permite culpa se prevista."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O excesso na legítima defesa",
+     "alternativas": [
+      "é sempre permitido",
+      "só vale para civis",
+      "nunca é punível",
+      "extingue o processo",
+      "é punível quando doloso ou culposo"
+     ],
+     "correta": 4,
+     "comentario": "Art. 23, parágrafo único."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Segundo o art. 13, o resultado é imputado a quem",
+     "alternativas": [
+      "lhe deu causa",
+      "apenas assistiu sem dever de agir",
+      "soube depois",
+      "registrou o fato",
+      "é parente do autor"
+     ],
+     "correta": 0,
+     "comentario": "Relação de causalidade."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 13.022 atribui à guarda, como competência geral,",
+     "alternativas": [
+      "proteger bens, serviços, logradouros e instalações do Município",
+      "julgar infratores",
+      "emitir passaportes",
+      "comandar a Polícia Civil",
+      "patrulhar fronteiras"
+     ],
+     "correta": 0,
+     "comentario": "Art. 4º."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A escuta atenta evita conflitos. Quem se sente ouvido tende a baixar o tom, ainda que continue discordando.”",
+     "enunciado": "De acordo com o texto, ouvir com atenção",
+     "alternativas": [
+      "aumenta os conflitos",
+      "ajuda a reduzir a tensão, mesmo sem acordo",
+      "é inútil quando há divergência",
+      "obriga a concordar",
+      "elimina toda discordância"
+     ],
+     "correta": 1,
+     "comentario": "A discordância pode continuar."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A escuta atenta evita conflitos. Quem se sente ouvido tende a baixar o tom, ainda que continue discordando.”",
+     "enunciado": "A expressão “ainda que” indica",
+     "alternativas": [
+      "concessão",
+      "finalidade",
+      "condição",
+      "consequência",
+      "causa"
+     ],
+     "correta": 0,
+     "comentario": "Equivale a “embora”."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“A escuta atenta evita conflitos. Quem se sente ouvido tende a baixar o tom, ainda que continue discordando.”",
+     "enunciado": "Em “Quem se sente ouvido”, o “se” é",
+     "alternativas": [
+      "conjunção integrante",
+      "partícula de realce sem ligação com o verbo",
+      "parte de verbo pronominal",
+      "índice de sujeito indeterminado",
+      "conjunção condicional"
+     ],
+     "correta": 2,
+     "comentario": "Sentir-se."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "Fui eu que fez o laudo.",
+      "Mais de um guarda compareceu.",
+      "Vossa Excelência estais cansado.",
+      "Os Estados Unidos é grande.",
+      "Mais de um guarda compareceram sem reciprocidade."
+     ],
+     "correta": 1,
+     "comentario": "“Mais de um” pede singular em regra."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase está correta em",
+     "alternativas": [
+      "Entregou o rádio àquele guarda.",
+      "Vou à pé.",
+      "Começaram à discutir.",
+      "Falou à respeito disso.",
+      "Ficou frente à frente."
+     ],
+     "correta": 0,
+     "comentario": "A + aquele."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a regência correta.",
+     "alternativas": [
+      "Lembrei do fato, sem pronome.",
+      "Sua atitude implicou demissão.",
+      "Fui no médico.",
+      "Ela namora com ele, na norma tradicional.",
+      "Sua atitude implicou em demissão, na norma-padrão tradicional."
+     ],
+     "correta": 1,
+     "comentario": "Implicar (acarretar) é transitivo direto."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A colocação pronominal está correta em",
+     "alternativas": [
+      "Tudo resolveu-se logo.",
+      "Se diz muita coisa.",
+      "Em tratando-se de segurança, há regras.",
+      "Não diga-me isso.",
+      "Em se tratando de segurança, há regras."
+     ],
+     "correta": 4,
+     "comentario": "Próclise com “em” + gerúndio."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Recebe acento por causa de hiato",
+     "alternativas": [
+      "árvore",
+      "pé",
+      "lápis",
+      "saúde",
+      "sofá"
+     ],
+     "correta": 3,
+     "comentario": "U tônico sozinho na sílaba."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A vírgula está correta em",
+     "alternativas": [
+      "Os documentos porém, sumiram.",
+      "Os, documentos sumiram.",
+      "Os documentos sumiram porém, ontem.",
+      "Os documentos, porém, sumiram.",
+      "Porém os documentos, sumiram."
+     ],
+     "correta": 3,
+     "comentario": "Conjunção intercalada entre vírgulas."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O antônimo de “deferir” é",
+     "alternativas": [
+      "indeferir",
+      "diferir",
+      "aferir",
+      "conferir",
+      "inferir"
+     ],
+     "correta": 0,
+     "comentario": "Indeferir é negar."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Tráfego” e “tráfico” são",
+     "alternativas": [
+      "a mesma palavra",
+      "homônimos perfeitos",
+      "antônimos",
+      "sinônimos",
+      "parônimos"
+     ],
+     "correta": 4,
+     "comentario": "Parecidas, com sentidos diferentes."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há metáfora em",
+     "alternativas": [
+      "A cidade é grande.",
+      "Moro na cidade.",
+      "A cidade tem muitas formigas.",
+      "A cidade é um formigueiro.",
+      "A cidade cresceu."
+     ],
+     "correta": 3,
+     "comentario": "Comparação implícita."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Trabalhou para sustentar a família”, “para” indica",
+     "alternativas": [
+      "oposição",
+      "finalidade",
+      "posse",
+      "tempo",
+      "causa"
+     ],
+     "correta": 1,
+     "comentario": "Objetivo da ação."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está grafada corretamente",
+     "alternativas": [
+      "ascenção",
+      "pretensão",
+      "pretenção",
+      "extenção",
+      "compreenção"
+     ],
+     "correta": 1,
+     "comentario": "Pretensão com s."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A frase na voz ativa é",
+     "alternativas": [
+      "Isolou-se a área.",
+      "A área foi isolada.",
+      "A área está sendo isolada.",
+      "A área seria isolada.",
+      "A equipe isolou a área."
+     ],
+     "correta": 4,
+     "comentario": "O sujeito pratica a ação."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga situa-se no estado do",
+     "alternativas": [
+      "Piauí",
+      "Ceará",
+      "Rio Grande do Norte",
+      "Pernambuco",
+      "Maranhão"
+     ],
+     "correta": 1,
+     "comentario": "Município cearense."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O município criado em 1992 a partir de Pacatuba é",
+     "alternativas": [
+      "Itaitinga",
+      "Aquiraz",
+      "Horizonte",
+      "Maracanaú",
+      "Eusébio"
+     ],
+     "correta": 0,
+     "comentario": "Itaitinga."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Faz limite com Itaitinga",
+     "alternativas": [
+      "Maracanaú",
+      "Icó",
+      "Camocim",
+      "Juazeiro do Norte",
+      "Tauá"
+     ],
+     "correta": 0,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "A capital que faz limite com Itaitinga é",
+     "alternativas": [
+      "Teresina",
+      "Natal",
+      "Fortaleza",
+      "Recife",
+      "São Luís"
+     ],
+     "correta": 2,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "“Pedra de cor branca” é o significado atribuído ao nome",
+     "alternativas": [
+      "Aquiraz",
+      "Pacatuba",
+      "Guaiúba",
+      "Itaitinga",
+      "Maracanaú"
+     ],
+     "correta": 3,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Dividindo 120 em partes proporcionais a 1 e 3, a maior parte é",
+     "alternativas": [
+      "30",
+      "40",
+      "80",
+      "90",
+      "60"
+     ],
+     "correta": 3,
+     "comentario": "120 / 4 x 3."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Em um grupo, 10 gostam de A, 8 de B e 3 de ambos. Gostam de A ou B",
+     "alternativas": [
+      "10",
+      "12",
+      "15",
+      "21",
+      "18"
+     ],
+     "correta": 2,
+     "comentario": "10 + 8 - 3."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "De quantas formas 3 pessoas podem formar uma fila?",
+     "alternativas": [
+      "9",
+      "12",
+      "6",
+      "3",
+      "1"
+     ],
+     "correta": 2,
+     "comentario": "3 x 2 x 1."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O 5º termo da PA 2, 5, 8, ... é",
+     "alternativas": [
+      "14",
+      "15",
+      "12",
+      "17",
+      "11"
+     ],
+     "correta": 0,
+     "comentario": "2 + 4 x 3."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A área de um quadrado de lado 7 m é",
+     "alternativas": [
+      "49 m²",
+      "28 m²",
+      "14 m²",
+      "56 m²",
+      "21 m²"
+     ],
+     "correta": 0,
+     "comentario": "7 x 7."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Excel, a função que retorna o maior valor é",
+     "alternativas": [
+      "SE",
+      "SOMA",
+      "MÍNIMO",
+      "MÁXIMO",
+      "MÉDIA"
+     ],
+     "correta": 3,
+     "comentario": "Função de máximo."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "A verificação em duas etapas serve para",
+     "alternativas": [
+      "compactar arquivos",
+      "reforçar a segurança do acesso",
+      "aumentar a velocidade",
+      "imprimir",
+      "liberar espaço"
+     ],
+     "correta": 1,
+     "comentario": "Segundo fator."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Malware que cifra arquivos e exige resgate é",
+     "alternativas": [
+      "driver",
+      "spyware apenas",
+      "cookie",
+      "firewall",
+      "ransomware"
+     ],
+     "correta": 4,
+     "comentario": "Sequestro de dados."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Cópia de segurança é chamada de",
+     "alternativas": [
+      "boot",
+      "download",
+      "backup",
+      "cache",
+      "login"
+     ],
+     "correta": 2,
+     "comentario": "Backup."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "HTTPS indica que a comunicação é",
+     "alternativas": [
+      "gratuita",
+      "criptografada",
+      "apenas local",
+      "sempre confiável quanto ao conteúdo",
+      "sem internet"
+     ],
+     "correta": 1,
+     "comentario": "Protege o tráfego, não garante o site."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Matar alguém é o tipo penal de",
+     "alternativas": [
+      "latrocínio",
+      "infanticídio",
+      "rixa",
+      "lesão corporal",
+      "homicídio"
+     ],
+     "correta": 4,
+     "comentario": "Art. 121."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ofender a integridade corporal ou a saúde de outrem é",
+     "alternativas": [
+      "ameaça",
+      "injúria",
+      "lesão corporal",
+      "maus-tratos apenas",
+      "rixa"
+     ],
+     "correta": 2,
+     "comentario": "Art. 129."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Imputar falsamente a alguém fato definido como crime é",
+     "alternativas": [
+      "denunciação sem fato",
+      "difamação",
+      "calúnia",
+      "injúria",
+      "ameaça"
+     ],
+     "correta": 2,
+     "comentario": "Art. 138."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ofender a dignidade ou o decoro de alguém é",
+     "alternativas": [
+      "difamação",
+      "calúnia",
+      "ameaça",
+      "injúria",
+      "constrangimento ilegal"
+     ],
+     "correta": 3,
+     "comentario": "Art. 140."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Prometer causar mal injusto e grave a alguém é",
+     "alternativas": [
+      "perseguição patrimonial",
+      "calúnia",
+      "roubo",
+      "extorsão",
+      "ameaça"
+     ],
+     "correta": 4,
+     "comentario": "Art. 147."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Privar alguém da liberdade é",
+     "alternativas": [
+      "abandono de incapaz",
+      "rixa",
+      "violação de domicílio",
+      "omissão de socorro",
+      "sequestro ou cárcere privado"
+     ],
+     "correta": 4,
+     "comentario": "Art. 148."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Entrar em casa alheia contra a vontade do morador é",
+     "alternativas": [
+      "apropriação indébita",
+      "dano",
+      "esbulho de correspondência",
+      "furto",
+      "violação de domicílio"
+     ],
+     "correta": 4,
+     "comentario": "Art. 150."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Subtrair coisa alheia móvel sem violência ou ameaça é",
+     "alternativas": [
+      "extorsão",
+      "estelionato",
+      "dano",
+      "roubo",
+      "furto"
+     ],
+     "correta": 4,
+     "comentario": "Art. 155."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Roubo seguido de morte é chamado de",
+     "alternativas": [
+      "latrocínio",
+      "infanticídio",
+      "homicídio culposo",
+      "rixa qualificada",
+      "extorsão indireta"
+     ],
+     "correta": 0,
+     "comentario": "Art. 157, § 3º."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Constranger alguém, com violência ou grave ameaça, a fazer algo para obter vantagem econômica é",
+     "alternativas": [
+      "furto",
+      "receptação",
+      "peculato",
+      "extorsão",
+      "estelionato"
+     ],
+     "correta": 3,
+     "comentario": "Art. 158."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Obter vantagem ilícita induzindo alguém em erro por fraude é",
+     "alternativas": [
+      "dano",
+      "estelionato",
+      "furto qualificado",
+      "roubo",
+      "extorsão"
+     ],
+     "correta": 1,
+     "comentario": "Art. 171."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Apoderar-se de coisa alheia de que já tinha a posse é",
+     "alternativas": [
+      "apropriação indébita",
+      "estelionato",
+      "roubo",
+      "furto",
+      "receptação"
+     ],
+     "correta": 0,
+     "comentario": "Art. 168."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Comprar coisa que sabe ser produto de crime é",
+     "alternativas": [
+      "estelionato",
+      "favorecimento pessoal",
+      "receptação",
+      "furto",
+      "apropriação de coisa achada"
+     ],
+     "correta": 2,
+     "comentario": "Art. 180."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Destruir coisa alheia é crime de",
+     "alternativas": [
+      "usurpação de função",
+      "esbulho",
+      "fraude",
+      "furto de uso",
+      "dano"
+     ],
+     "correta": 4,
+     "comentario": "Art. 163."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Constranger alguém, com violência ou grave ameaça, a ter conjunção carnal é",
+     "alternativas": [
+      "importunação sexual",
+      "corrupção de menores",
+      "assédio sexual",
+      "estupro",
+      "violação sexual mediante fraude"
+     ],
+     "correta": 3,
+     "comentario": "Art. 213."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Praticar ato libidinoso contra alguém sem anuência, sem violência, para satisfazer a lascívia, é",
+     "alternativas": [
+      "estupro",
+      "ato obsceno apenas",
+      "importunação sexual",
+      "assédio sexual",
+      "rufianismo"
+     ],
+     "correta": 2,
+     "comentario": "Art. 215-A."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "No assédio sexual, o agente se prevalece de",
+     "alternativas": [
+      "parentesco distante apenas",
+      "embriaguez própria",
+      "anonimato",
+      "superioridade hierárquica ou ascendência no emprego, cargo ou função",
+      "amizade"
+     ],
+     "correta": 3,
+     "comentario": "Art. 216-A."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "No estupro de vulnerável, considera-se vulnerável por idade o menor de",
+     "alternativas": [
+      "14 anos",
+      "18 anos",
+      "12 anos",
+      "16 anos",
+      "21 anos"
+     ],
+     "correta": 0,
+     "comentario": "Art. 217-A."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É isento de pena, em regra, quem furta sem violência",
+     "alternativas": [
+      "um colega de trabalho",
+      "um vizinho",
+      "o cônjuge na constância da sociedade conjugal, se a vítima não for idosa",
+      "um ex-empregado",
+      "um amigo"
+     ],
+     "correta": 2,
+     "comentario": "Art. 181, I, e art. 183."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Divulgar cena de sexo sem consentimento da vítima é conduta do artigo",
+     "alternativas": [
+      "289",
+      "218-C",
+      "121",
+      "155",
+      "312"
+     ],
+     "correta": 1,
+     "comentario": "Art. 218-C."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Registrar bem uma ocorrência é contar o que aconteceu sem enfeites. Opiniões confundem; fatos, datas e nomes esclarecem.”",
+     "enunciado": "O texto recomenda um registro",
+     "alternativas": [
+      "poético",
+      "longo e enfeitado",
+      "objetivo",
+      "baseado em opiniões",
+      "sem nomes"
+     ],
+     "correta": 2,
+     "comentario": "Fatos, não opiniões."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Registrar bem uma ocorrência é contar o que aconteceu sem enfeites. Opiniões confundem; fatos, datas e nomes esclarecem.”",
+     "enunciado": "O ponto e vírgula separa",
+     "alternativas": [
+      "um vocativo",
+      "sujeito e predicado",
+      "duas orações com ideias opostas",
+      "artigo e substantivo",
+      "um aposto inicial"
+     ],
+     "correta": 2,
+     "comentario": "Contraste entre opiniões e fatos."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Registrar bem uma ocorrência é contar o que aconteceu sem enfeites. Opiniões confundem; fatos, datas e nomes esclarecem.”",
+     "enunciado": "Na frase “Opiniões confundem”, o sujeito é",
+     "alternativas": [
+      "Opiniões",
+      "oculto",
+      "inexistente",
+      "indeterminado",
+      "confundem"
+     ],
+     "correta": 0,
+     "comentario": "Quem confunde."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "Há bastante provas.",
+      "Ela está meia cansada.",
+      "Há bastantes provas.",
+      "É meio-dia e meio.",
+      "Muito obrigado, disse a mulher."
+     ],
+     "correta": 2,
+     "comentario": "“Bastantes” é pronome adjetivo aqui."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase é proibida em",
+     "alternativas": [
+      "Fui à delegacia.",
+      "Saiu às pressas.",
+      "Disse a ela a verdade.",
+      "Referiu-se à testemunha.",
+      "Voltou às 10h."
+     ],
+     "correta": 2,
+     "comentario": "Não há artigo antes de pronome pessoal."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Visar” no sentido de ter como objetivo, na norma tradicional, exige",
+     "alternativas": [
+      "a preposição “em”",
+      "a preposição “de”",
+      "nenhum complemento",
+      "a preposição “com”",
+      "a preposição “a”"
+     ],
+     "correta": 4,
+     "comentario": "Visar ao bem comum."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a próclise correta.",
+     "alternativas": [
+      "Alguém disse-lhe.",
+      "Espero que me avisem.",
+      "Espero que avisem-me.",
+      "Aqui trabalha-se muito, sem pausa após “aqui”.",
+      "Nunca chamaram-no."
+     ],
+     "correta": 1,
+     "comentario": "A conjunção “que” atrai."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É oxítona acentuada",
+     "alternativas": [
+      "além",
+      "tórax",
+      "fórum",
+      "álbum",
+      "júri"
+     ],
+     "correta": 0,
+     "comentario": "Terminada em -em."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Cumprimento” e “comprimento” são",
+     "alternativas": [
+      "sinônimos",
+      "formas do mesmo verbo",
+      "antônimos",
+      "parônimos",
+      "iguais no sentido"
+     ],
+     "correta": 3,
+     "comentario": "Saudação e extensão."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “O silêncio gritava na sala”, há",
+     "alternativas": [
+      "erro de concordância",
+      "sentido figurado",
+      "linguagem técnica",
+      "voz passiva",
+      "sentido literal"
+     ],
+     "correta": 1,
+     "comentario": "Personificação."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Portanto” indica",
+     "alternativas": [
+      "comparação",
+      "conclusão",
+      "concessão",
+      "condição",
+      "oposição"
+     ],
+     "correta": 1,
+     "comentario": "Conjunção conclusiva."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A palavra “os” em “Encontrei os documentos” é",
+     "alternativas": [
+      "numeral",
+      "artigo",
+      "pronome oblíquo",
+      "advérbio",
+      "preposição"
+     ],
+     "correta": 1,
+     "comentario": "Acompanha o substantivo."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está correta a escrita",
+     "alternativas": [
+      "Moro há dois quilômetros daqui.",
+      "Daqui há pouco saio.",
+      "A dois anos não o vejo.",
+      "Há dois anos não o vejo.",
+      "Chegará há noite."
+     ],
+     "correta": 3,
+     "comentario": "“Há” para tempo passado."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O sinônimo de “cessar” é",
+     "alternativas": [
+      "insistir",
+      "iniciar",
+      "ceder",
+      "ampliar",
+      "interromper"
+     ],
+     "correta": 4,
+     "comentario": "Parar."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O plural correto de “cidadão” é",
+     "alternativas": [
+      "cidadães",
+      "cidadãoes",
+      "cidadans",
+      "cidadãos",
+      "cidadões"
+     ],
+     "correta": 3,
+     "comentario": "Cidadãos."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "A criação de Itaitinga ocorreu no ano de",
+     "alternativas": [
+      "1889",
+      "1930",
+      "1992",
+      "1951",
+      "2010"
+     ],
+     "correta": 2,
+     "comentario": "1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Antes de ser município, o território pertencia a",
+     "alternativas": [
+      "Baturité",
+      "Pacatuba",
+      "Itapiúna",
+      "Russas",
+      "Caucaia"
+     ],
+     "correta": 1,
+     "comentario": "Pacatuba."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Faz limite com Itaitinga",
+     "alternativas": [
+      "Crateús",
+      "Barbalha",
+      "Acaraú",
+      "Guaiúba",
+      "Limoeiro do Norte"
+     ],
+     "correta": 3,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Faz limite com Itaitinga",
+     "alternativas": [
+      "Itapipoca",
+      "Várzea Alegre",
+      "Jaguaruana",
+      "Ubajara",
+      "Horizonte"
+     ],
+     "correta": 4,
+     "comentario": "Perfil do IPECE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O antigo nome “Itapó” está ligado a",
+     "alternativas": [
+      "Itaitinga",
+      "Itarema",
+      "Itatira",
+      "Itapiúna",
+      "Itaiçaba"
+     ],
+     "correta": 0,
+     "comentario": "IBGE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Um valor de 100 sobe 10% e depois cai 10%. O resultado é",
+     "alternativas": [
+      "99",
+      "101",
+      "110",
+      "100",
+      "90"
+     ],
+     "correta": 0,
+     "comentario": "110 - 11."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A negação de “p e q” é",
+     "alternativas": [
+      "se p então q",
+      "não p e não q",
+      "p e não q sempre",
+      "p ou q",
+      "não p ou não q"
+     ],
+     "correta": 4,
+     "comentario": "Lei de De Morgan."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Se hoje é segunda-feira, daqui a 10 dias será",
+     "alternativas": [
+      "sexta-feira",
+      "terça-feira",
+      "quinta-feira",
+      "sábado",
+      "quarta-feira"
+     ],
+     "correta": 2,
+     "comentario": "10 = 7 + 3."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Quantas duplas diferentes se formam com 5 pessoas?",
+     "alternativas": [
+      "20",
+      "5",
+      "25",
+      "15",
+      "10"
+     ],
+     "correta": 4,
+     "comentario": "5 x 4 / 2."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "2,5 km equivalem a",
+     "alternativas": [
+      "25.000 m",
+      "2.050 m",
+      "2.500 m",
+      "205 m",
+      "250 m"
+     ],
+     "correta": 2,
+     "comentario": "x 1.000."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No e-mail, “encaminhar” serve para",
+     "alternativas": [
+      "bloquear o remetente",
+      "apagar a mensagem",
+      "enviar a mensagem recebida a outra pessoa",
+      "marcar como spam",
+      "salvar o contato"
+     ],
+     "correta": 2,
+     "comentario": "Forward."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No PowerPoint, o efeito entre um slide e outro é a",
+     "alternativas": [
+      "macro",
+      "fórmula",
+      "tabela",
+      "animação de um objeto",
+      "transição"
+     ],
+     "correta": 4,
+     "comentario": "Transição."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "OneDrive e Google Drive são serviços de",
+     "alternativas": [
+      "edição de áudio apenas",
+      "sistema operacional",
+      "hardware",
+      "armazenamento em nuvem",
+      "antivírus"
+     ],
+     "correta": 3,
+     "comentario": "Nuvem."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Dado pessoal sensível inclui",
+     "alternativas": [
+      "o nome de uma rua",
+      "o preço de um produto",
+      "a previsão do tempo",
+      "informação de saúde",
+      "o horário de uma loja"
+     ],
+     "correta": 3,
+     "comentario": "LGPD, art. 5º, II."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Ao se afastar do computador, o recomendado é",
+     "alternativas": [
+      "anotar a senha no monitor",
+      "deixar a sessão aberta",
+      "bloquear a tela",
+      "emprestar o login",
+      "desativar a senha"
+     ],
+     "correta": 2,
+     "comentario": "Segurança."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Falsificar, fabricando ou alterando, moeda em curso é crime de",
+     "alternativas": [
+      "falsidade ideológica",
+      "sonegação",
+      "moeda falsa",
+      "estelionato",
+      "petrechos apenas"
+     ],
+     "correta": 2,
+     "comentario": "Art. 289."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Falsificar documento emitido por órgão público é",
+     "alternativas": [
+      "falsidade de documento particular",
+      "falsa identidade",
+      "peculato",
+      "falsificação de documento público",
+      "falso testemunho"
+     ],
+     "correta": 3,
+     "comentario": "Art. 297."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Inserir declaração falsa em documento verdadeiro, com fim juridicamente relevante, é",
+     "alternativas": [
+      "falsa perícia",
+      "falsidade ideológica",
+      "moeda falsa",
+      "uso de documento falso",
+      "falsificação material"
+     ],
+     "correta": 1,
+     "comentario": "Art. 299."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Atribuir-se falsa identidade para obter vantagem é o crime do art.",
+     "alternativas": [
+      "307",
+      "155",
+      "333",
+      "312",
+      "289"
+     ],
+     "correta": 0,
+     "comentario": "Art. 307."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Fazer uso de documento falsificado é",
+     "alternativas": [
+      "uso de documento falso",
+      "peculato",
+      "fraude processual",
+      "condescendência",
+      "prevaricação"
+     ],
+     "correta": 0,
+     "comentario": "Art. 304."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O funcionário que se apropria de bem público de que tem a posse em razão do cargo comete",
+     "alternativas": [
+      "furto de uso",
+      "peculato",
+      "prevaricação",
+      "concussão",
+      "corrupção passiva"
+     ],
+     "correta": 1,
+     "comentario": "Art. 312."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Solicitar vantagem indevida em razão da função é",
+     "alternativas": [
+      "corrupção passiva",
+      "resistência",
+      "corrupção ativa",
+      "peculato",
+      "concussão"
+     ],
+     "correta": 0,
+     "comentario": "Art. 317."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Oferecer vantagem indevida a funcionário para que pratique ato de ofício é",
+     "alternativas": [
+      "corrupção passiva",
+      "corrupção ativa",
+      "concussão",
+      "tráfico de influência",
+      "desacato"
+     ],
+     "correta": 1,
+     "comentario": "Art. 333."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Retardar ato de ofício para satisfazer interesse pessoal é",
+     "alternativas": [
+      "peculato",
+      "advocacia administrativa",
+      "concussão",
+      "prevaricação",
+      "desobediência"
+     ],
+     "correta": 3,
+     "comentario": "Art. 319."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Opor-se à execução de ato legal com violência ou ameaça é",
+     "alternativas": [
+      "desacato",
+      "evasão",
+      "desobediência",
+      "usurpação",
+      "resistência"
+     ],
+     "correta": 4,
+     "comentario": "Art. 329."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Desobedecer a ordem legal de funcionário público é",
+     "alternativas": [
+      "prevaricação",
+      "resistência",
+      "desacato",
+      "desobediência",
+      "corrupção"
+     ],
+     "correta": 3,
+     "comentario": "Art. 330."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Desrespeitar funcionário público no exercício da função é",
+     "alternativas": [
+      "peculato",
+      "calúnia contra morto",
+      "concussão",
+      "desacato",
+      "resistência passiva"
+     ],
+     "correta": 3,
+     "comentario": "Art. 331."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Deixar, por indulgência, de responsabilizar subordinado que cometeu infração no cargo é",
+     "alternativas": [
+      "favorecimento real",
+      "condescendência criminosa",
+      "omissão de socorro",
+      "abandono de função",
+      "prevaricação"
+     ],
+     "correta": 1,
+     "comentario": "Art. 320."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O inquérito policial é presidido pelo",
+     "alternativas": [
+      "delegado de polícia",
+      "prefeito",
+      "guarda municipal",
+      "promotor",
+      "juiz"
+     ],
+     "correta": 0,
+     "comentario": "Autoridade policial."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Com indiciado preso, o prazo geral do inquérito no CPP é de",
+     "alternativas": [
+      "90 dias",
+      "30 dias",
+      "5 dias",
+      "60 dias",
+      "10 dias"
+     ],
+     "correta": 4,
+     "comentario": "Art. 10."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A autoridade policial, diante de um inquérito instaurado,",
+     "alternativas": [
+      "pode absolver o suspeito",
+      "pode fixar a pena",
+      "pode arquivá-lo se a vítima pedir",
+      "pode arquivá-lo quando quiser",
+      "não pode mandar arquivá-lo"
+     ],
+     "correta": 4,
+     "comentario": "Art. 17."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Logo que souber da infração, a autoridade policial deve",
+     "alternativas": [
+      "dirigir-se ao local e preservar o estado das coisas",
+      "limpar o local",
+      "julgar o fato",
+      "aguardar ordem do prefeito",
+      "liberar os objetos"
+     ],
+     "correta": 0,
+     "comentario": "Art. 6º, I."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Nos crimes de ação pública condicionada, o inquérito depende de",
+     "alternativas": [
+      "denúncia recebida",
+      "representação",
+      "mandado de prisão",
+      "sentença",
+      "autorização do prefeito"
+     ],
+     "correta": 1,
+     "comentario": "Art. 5º, § 4º."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A notícia do crime levada à autoridade é a",
+     "alternativas": [
+      "res judicata",
+      "vacatio legis",
+      "reformatio in pejus",
+      "abolitio criminis",
+      "notitia criminis"
+     ],
+     "correta": 4,
+     "comentario": "Termo técnico."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O inquérito é procedimento",
+     "alternativas": [
+      "inquisitivo e sigiloso quando necessário",
+      "julgado por júri",
+      "com contraditório pleno obrigatório",
+      "privativo da vítima",
+      "sem forma escrita"
+     ],
+     "correta": 0,
+     "comentario": "Art. 20 e doutrina."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Prevenir custa menos que remediar. Uma ronda atenta pode impedir o dano antes que ele exista.”",
+     "enunciado": "A ideia central é a valorização da",
+     "alternativas": [
+      "prevenção",
+      "reparação",
+      "omissão",
+      "punição",
+      "burocracia"
+     ],
+     "correta": 0,
+     "comentario": "Prevenir antes do dano."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Prevenir custa menos que remediar. Uma ronda atenta pode impedir o dano antes que ele exista.”",
+     "enunciado": "Em “menos que remediar”, há",
+     "alternativas": [
+      "causa",
+      "concessão",
+      "comparação",
+      "finalidade",
+      "condição"
+     ],
+     "correta": 2,
+     "comentario": "Compara prevenir e remediar."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Prevenir custa menos que remediar. Uma ronda atenta pode impedir o dano antes que ele exista.”",
+     "enunciado": "O pronome “ele” retoma",
+     "alternativas": [
+      "o guarda",
+      "a atenção",
+      "o dano",
+      "a ronda",
+      "o custo"
+     ],
+     "correta": 2,
+     "comentario": "Antecedente."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "Houveram falhas.",
+      "Falta dois dias para a prova.",
+      "Devem haver dúvidas.",
+      "Precisam-se de guardas.",
+      "Faltam dois dias para a prova."
+     ],
+     "correta": 4,
+     "comentario": "O sujeito é “dois dias”."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase está correta em",
+     "alternativas": [
+      "Saiu à pé.",
+      "Falou à ele.",
+      "Saiu à noite.",
+      "Começou à chover.",
+      "Escreveu à lápis."
+     ],
+     "correta": 2,
+     "comentario": "Locução adverbial feminina."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a regência correta.",
+     "alternativas": [
+      "Ele chegou em casa, na norma-padrão tradicional.",
+      "Esqueci do nome.",
+      "Todos simpatizaram com a proposta.",
+      "Todos se simpatizaram com a proposta.",
+      "O guarda assistiu o ferido ao jogo."
+     ],
+     "correta": 2,
+     "comentario": "“Simpatizar” não é pronominal."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há próclise correta em",
+     "alternativas": [
+      "Jamais apresentaria-me.",
+      "Quando apresentou-se, foi ouvido.",
+      "Não apresentou-se.",
+      "Quando se apresentou, foi ouvido.",
+      "Me apresentei cedo."
+     ],
+     "correta": 3,
+     "comentario": "Conjunção subordinativa atrai."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É proparoxítona",
+     "alternativas": [
+      "ruim",
+      "rapaz",
+      "nobre",
+      "fiscal",
+      "trânsito"
+     ],
+     "correta": 4,
+     "comentario": "Trân-si-to."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A vírgula isola um aposto em",
+     "alternativas": [
+      "Chegou, a supervisora.",
+      "Maria chegou, cedo demais, e, saiu.",
+      "Maria, chegou cedo.",
+      "Maria, a supervisora, chegou.",
+      "A supervisora, pediu silêncio."
+     ],
+     "correta": 3,
+     "comentario": "Explica quem é Maria."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O sinônimo de “apreender” em sentido policial é",
+     "alternativas": [
+      "esquecer",
+      "ensinar",
+      "devolver",
+      "soltar",
+      "confiscar"
+     ],
+     "correta": 4,
+     "comentario": "Tomar sob guarda."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Flagrante” e “fragrante” são",
+     "alternativas": [
+      "homônimos perfeitos",
+      "sinônimos",
+      "parônimos",
+      "a mesma palavra",
+      "antônimos"
+     ],
+     "correta": 2,
+     "comentario": "Evidente e perfumado."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há sentido figurado em",
+     "alternativas": [
+      "A lei foi publicada.",
+      "A lei tem dez artigos.",
+      "A lei mudou em 2023.",
+      "O guarda leu a lei.",
+      "A lei é a espinha dorsal da ordem."
+     ],
+     "correta": 4,
+     "comentario": "Metáfora."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Saiu sem avisar”, “sem” é",
+     "alternativas": [
+      "advérbio",
+      "pronome",
+      "preposição",
+      "conjunção coordenativa",
+      "artigo"
+     ],
+     "correta": 2,
+     "comentario": "Liga o verbo à oração reduzida."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está grafada corretamente",
+     "alternativas": [
+      "suspeissão",
+      "suspeição",
+      "suspeisão",
+      "suspeiçam",
+      "suspeicão"
+     ],
+     "correta": 1,
+     "comentario": "Suspeição."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Na voz passiva, “A perícia examinou o local” fica",
+     "alternativas": [
+      "O local examinou a perícia.",
+      "Examinaram a perícia.",
+      "A perícia foi examinada pelo local.",
+      "A perícia havia examinado o local.",
+      "O local foi examinado pela perícia."
+     ],
+     "correta": 4,
+     "comentario": "Transposição."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga é um município",
+     "alternativas": [
+      "do Cariri",
+      "cearense da Região Metropolitana de Fortaleza",
+      "do Sertão dos Inhamuns",
+      "do litoral do Piauí",
+      "da fronteira com Pernambuco"
+     ],
+     "correta": 1,
+     "comentario": "RMF."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "A década de criação de Itaitinga é a mesma do ano",
+     "alternativas": [
+      "2012",
+      "1983",
+      "1975",
+      "1992",
+      "2003"
+     ],
+     "correta": 3,
+     "comentario": "Anos 1990."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Os distritos de origem citados pelo IBGE são Itapó e",
+     "alternativas": [
+      "Gereraú",
+      "Itans",
+      "Tapera",
+      "Pajuçara",
+      "Messejana"
+     ],
+     "correta": 0,
+     "comentario": "IBGE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Faz limite com Itaitinga",
+     "alternativas": [
+      "Trairi",
+      "Pacatuba",
+      "Paracuru",
+      "Morada Nova",
+      "Beberibe"
+     ],
+     "correta": 1,
+     "comentario": "IPECE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O nome Itaitinga vem do",
+     "alternativas": [
+      "iorubá",
+      "espanhol",
+      "latim",
+      "árabe",
+      "tupi"
+     ],
+     "correta": 4,
+     "comentario": "IPECE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "20% de um número é 40. O número é",
+     "alternativas": [
+      "80",
+      "200",
+      "800",
+      "160",
+      "400"
+     ],
+     "correta": 1,
+     "comentario": "40 / 0,2."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O número divisível por 3 é",
+     "alternativas": [
+      "122",
+      "124",
+      "131",
+      "100",
+      "123"
+     ],
+     "correta": 4,
+     "comentario": "1+2+3 = 6."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A soma de x + y = 10 e x - y = 4 dá x igual a",
+     "alternativas": [
+      "6",
+      "14",
+      "3",
+      "4",
+      "7"
+     ],
+     "correta": 4,
+     "comentario": "2x = 14."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Uma urna tem 3 bolas vermelhas e 7 azuis. A chance de tirar vermelha é",
+     "alternativas": [
+      "50%",
+      "3%",
+      "70%",
+      "30%",
+      "43%"
+     ],
+     "correta": 3,
+     "comentario": "3 em 10."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "1 m³ equivale a",
+     "alternativas": [
+      "1.000 litros",
+      "10 litros",
+      "100 litros",
+      "1 litro",
+      "10.000 litros"
+     ],
+     "correta": 0,
+     "comentario": "Volume."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Uma senha mais segura é",
+     "alternativas": [
+      "longa e única para cada serviço",
+      "o próprio nome",
+      "a data de nascimento",
+      "igual em todos os sites",
+      "123456"
+     ],
+     "correta": 0,
+     "comentario": "Boas práticas."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Phishing feito por SMS é chamado de",
+     "alternativas": [
+      "spear phishing",
+      "vishing",
+      "trojan",
+      "worm",
+      "smishing"
+     ],
+     "correta": 4,
+     "comentario": "SMS."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "O navegador que guarda os endereços visitados usa o",
+     "alternativas": [
+      "rodapé",
+      "firewall",
+      "histórico",
+      "cabeçalho",
+      "driver"
+     ],
+     "correta": 2,
+     "comentario": "Histórico."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No Excel, =SE(A1>=5;\"Sim\";\"Não\"), com A1 igual a 5, retorna",
+     "alternativas": [
+      "erro",
+      "Sim",
+      "5",
+      "Não",
+      "VERDADEIRO"
+     ],
+     "correta": 1,
+     "comentario": "5 >= 5."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "É um programa de videoconferência",
+     "alternativas": [
+      "Calc",
+      "Writer",
+      "Impress",
+      "Ubuntu",
+      "Zoom"
+     ],
+     "correta": 4,
+     "comentario": "Videochamada."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Quando a infração deixa vestígios, o exame de corpo de delito é",
+     "alternativas": [
+      "facultativo sempre",
+      "proibido",
+      "substituído pela confissão",
+      "indispensável",
+      "feito só em juízo civil"
+     ],
+     "correta": 3,
+     "comentario": "Art. 158."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A confissão do acusado, quanto ao corpo de delito,",
+     "alternativas": [
+      "não pode supri-lo",
+      "dispensa qualquer prova",
+      "vale como sentença",
+      "encerra o processo",
+      "o substitui sempre"
+     ],
+     "correta": 0,
+     "comentario": "Art. 158."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A cadeia de custódia serve para",
+     "alternativas": [
+      "documentar a história do vestígio",
+      "prender o suspeito",
+      "definir a pena",
+      "arquivar o inquérito",
+      "fixar fiança"
+     ],
+     "correta": 0,
+     "comentario": "Art. 158-A."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Provas ilícitas são",
+     "alternativas": [
+      "sempre aceitas",
+      "inadmissíveis e devem ser retiradas do processo",
+      "válidas após um ano",
+      "aceitas com multa",
+      "válidas se úteis à acusação"
+     ],
+     "correta": 1,
+     "comentario": "Art. 157."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A busca pessoal dispensa mandado quando há",
+     "alternativas": [
+      "simples antipatia",
+      "curiosidade do agente",
+      "ordem de comerciante",
+      "fundada suspeita de posse de arma ou objeto de crime",
+      "denúncia sem nenhum indício concreto"
+     ],
+     "correta": 3,
+     "comentario": "Art. 244."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A busca em mulher será feita",
+     "alternativas": [
+      "só com mandado do prefeito",
+      "por outra mulher, se não retardar ou prejudicar a diligência",
+      "sempre por homem",
+      "somente por juiz",
+      "nunca"
+     ],
+     "correta": 1,
+     "comentario": "Art. 249."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Considera-se em flagrante quem",
+     "alternativas": [
+      "foi condenado no passado",
+      "é suspeito de crime de um ano atrás",
+      "apenas planeja o crime",
+      "acaba de cometer a infração",
+      "é testemunha"
+     ],
+     "correta": 3,
+     "comentario": "Art. 302, II."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A prisão de alguém deve ser comunicada imediatamente",
+     "alternativas": [
+      "só ao delegado, sem mais ninguém",
+      "à imprensa",
+      "apenas ao prefeito",
+      "ao juiz, ao Ministério Público e à família ou pessoa indicada",
+      "à vítima apenas"
+     ],
+     "correta": 3,
+     "comentario": "Art. 306."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O auto de prisão em flagrante deve ser enviado ao juiz em até",
+     "alternativas": [
+      "24 horas",
+      "48 horas",
+      "10 dias",
+      "5 dias",
+      "72 horas"
+     ],
+     "correta": 0,
+     "comentario": "Art. 306, § 1º."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ao receber o flagrante, o juiz pode",
+     "alternativas": [
+      "condenar de imediato",
+      "arquivar sem decidir",
+      "relaxar a prisão ilegal, convertê-la em preventiva ou conceder liberdade provisória",
+      "enviar ao prefeito",
+      "apenas manter a prisão"
+     ],
+     "correta": 2,
+     "comentario": "Art. 310."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "As medidas cautelares devem observar",
+     "alternativas": [
+      "condição econômica apenas",
+      "vontade do agente",
+      "necessidade e adequação",
+      "sorte",
+      "conveniência da imprensa"
+     ],
+     "correta": 2,
+     "comentario": "Art. 282."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O emprego de força na prisão é permitido",
+     "alternativas": [
+      "nunca, em nenhuma hipótese",
+      "só o indispensável, em caso de resistência ou tentativa de fuga",
+      "sempre, como regra",
+      "como castigo",
+      "por pedido da vítima"
+     ],
+     "correta": 1,
+     "comentario": "Art. 284."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei Maria da Penha protege a mulher contra violência no âmbito",
+     "alternativas": [
+      "doméstico, familiar ou de relação íntima de afeto",
+      "apenas eleitoral",
+      "somente com coabitação",
+      "apenas comercial",
+      "apenas do trânsito"
+     ],
+     "correta": 0,
+     "comentario": "Art. 5º."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Destruir documentos pessoais da mulher é violência",
+     "alternativas": [
+      "patrimonial",
+      "moral",
+      "sexual",
+      "política",
+      "física"
+     ],
+     "correta": 0,
+     "comentario": "Art. 7º, IV."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Caluniar a mulher é violência",
+     "alternativas": [
+      "patrimonial",
+      "moral",
+      "sexual",
+      "econômica",
+      "física"
+     ],
+     "correta": 1,
+     "comentario": "Art. 7º, V."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Descumprir medida protetiva de urgência é",
+     "alternativas": [
+      "falta administrativa apenas",
+      "contravenção ambiental",
+      "mera infração de trânsito",
+      "crime",
+      "fato sem consequência"
+     ],
+     "correta": 3,
+     "comentario": "Art. 24-A."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O Estatuto do Desarmamento é a lei",
+     "alternativas": [
+      "11.343/2006",
+      "10.826/2003",
+      "13.022/2014",
+      "7.716/1989",
+      "9.605/1998"
+     ],
+     "correta": 1,
+     "comentario": "Número da lei."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Portar arma de uso permitido sem autorização e em desacordo com a lei é",
+     "alternativas": [
+      "falta disciplinar apenas",
+      "permitido em qualquer caso",
+      "fato atípico",
+      "crime",
+      "mera multa de trânsito"
+     ],
+     "correta": 3,
+     "comentario": "Art. 14."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O registro de arma de fogo autoriza, em regra, mantê-la",
+     "alternativas": [
+      "em casa ou no local de trabalho do titular responsável",
+      "no transporte coletivo",
+      "em bares",
+      "em qualquer via pública",
+      "em eventos"
+     ],
+     "correta": 0,
+     "comentario": "Art. 5º."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A idade mínima geral para adquirir arma de fogo é",
+     "alternativas": [
+      "16 anos",
+      "18 anos",
+      "25 anos",
+      "30 anos",
+      "21 anos"
+     ],
+     "correta": 2,
+     "comentario": "Art. 28, com exceções legais."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Proteger uma criança não é tarefa de uma só pessoa. A escola observa, a família cuida e o poder público age.”",
+     "enunciado": "Segundo o texto, a proteção da criança é",
+     "alternativas": [
+      "responsabilidade compartilhada",
+      "só do poder público",
+      "só da escola",
+      "desnecessária",
+      "só da família"
+     ],
+     "correta": 0,
+     "comentario": "Vários atores."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Proteger uma criança não é tarefa de uma só pessoa. A escola observa, a família cuida e o poder público age.”",
+     "enunciado": "Em “A escola observa”, o verbo está no",
+     "alternativas": [
+      "imperativo negativo",
+      "presente do indicativo",
+      "presente do subjuntivo",
+      "pretérito perfeito",
+      "futuro do presente"
+     ],
+     "correta": 1,
+     "comentario": "Ação atual."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Proteger uma criança não é tarefa de uma só pessoa. A escola observa, a família cuida e o poder público age.”",
+     "enunciado": "A última frase apresenta",
+     "alternativas": [
+      "uma ordem",
+      "uma dúvida",
+      "uma condição",
+      "uma pergunta",
+      "uma enumeração de ações e agentes"
+     ],
+     "correta": 4,
+     "comentario": "Três pares."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "São proibido os excessos.",
+      "Nós fomos nós mesmo.",
+      "Chegou os documentos.",
+      "Os alunos saiu.",
+      "A maioria dos alunos saiu."
+     ],
+     "correta": 4,
+     "comentario": "Concorda com “maioria”."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase está correta em",
+     "alternativas": [
+      "Falou à todos.",
+      "Entregou à um pai.",
+      "Fez uma visita à escola.",
+      "Ficou à esperar.",
+      "Visitou à escola."
+     ],
+     "correta": 2,
+     "comentario": "Visita a + a escola."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A regência correta é",
+     "alternativas": [
+      "Informei-o do que lhe disse o fato a.",
+      "Informei o fato ao conselheiro.",
+      "Respondi o ofício, na norma tradicional.",
+      "Informei ao conselheiro o qual fato a ele.",
+      "Perdoei o meu pai, na norma tradicional."
+     ],
+     "correta": 1,
+     "comentario": "Informar algo a alguém."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A colocação correta é",
+     "alternativas": [
+      "Que alegria ver-me-á.",
+      "Tudo se resolveu.",
+      "Nada resolveu-se.",
+      "Tudo resolveu-se.",
+      "Se resolveu tudo."
+     ],
+     "correta": 1,
+     "comentario": "“Tudo” atrai."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É acentuada por ser ditongo aberto em palavra oxítona",
+     "alternativas": [
+      "jiboia",
+      "plateia",
+      "assembleia",
+      "herói",
+      "ideia"
+     ],
+     "correta": 3,
+     "comentario": "Paroxítonas perderam o acento."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A vírgula está correta em",
+     "alternativas": [
+      "Se precisar chame, a equipe.",
+      "A equipe, chamou o conselho.",
+      "Se precisar, chame a equipe.",
+      "Chame, a, equipe.",
+      "O conselho atendeu, a criança."
+     ],
+     "correta": 2,
+     "comentario": "Oração antecipada."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O antônimo de “negligência” é",
+     "alternativas": [
+      "descuido",
+      "zelo",
+      "desleixo",
+      "omissão",
+      "descaso"
+     ],
+     "correta": 1,
+     "comentario": "Cuidado."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Mandado” e “mandato” significam, respectivamente,",
+     "alternativas": [
+      "voto e lei",
+      "multa e prisão",
+      "a mesma coisa",
+      "ordem judicial e período de um cargo eletivo",
+      "cargo e ordem"
+     ],
+     "correta": 3,
+     "comentario": "Parônimos."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há sentido figurado em",
+     "alternativas": [
+      "O navio chegou ao porto.",
+      "A família viajou.",
+      "A escola abriu.",
+      "O porto foi reformado.",
+      "Ela é o porto seguro da família."
+     ],
+     "correta": 4,
+     "comentario": "Metáfora."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A palavra “porém” é",
+     "alternativas": [
+      "interjeição",
+      "preposição",
+      "conjunção adversativa",
+      "advérbio de modo",
+      "pronome"
+     ],
+     "correta": 2,
+     "comentario": "Oposição."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está correta a grafia",
+     "alternativas": [
+      "reincidência",
+      "reincidencia",
+      "reincidênsia",
+      "reinsidência",
+      "reencidência"
+     ],
+     "correta": 0,
+     "comentario": "Com acento e c."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Caso haja risco, avise”, há ideia de",
+     "alternativas": [
+      "concessão",
+      "comparação",
+      "condição",
+      "consequência",
+      "causa"
+     ],
+     "correta": 2,
+     "comentario": "“Caso” condicional."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga foi criada no século",
+     "alternativas": [
+      "XVII",
+      "XXI",
+      "XVIII",
+      "XIX",
+      "XX"
+     ],
+     "correta": 4,
+     "comentario": "1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O município que cedeu território para formar Itaitinga foi",
+     "alternativas": [
+      "Crato",
+      "Icó",
+      "Iguatu",
+      "Pacatuba",
+      "Sobral"
+     ],
+     "correta": 3,
+     "comentario": "IBGE."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Um município limítrofe de Itaitinga é",
+     "alternativas": [
+      "Jucás",
+      "Mombaça",
+      "Eusébio",
+      "Orós",
+      "Cedro"
+     ],
+     "correta": 2,
+     "comentario": "IPECE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Outro município limítrofe é",
+     "alternativas": [
+      "Milagres",
+      "Granja",
+      "Viçosa do Ceará",
+      "Aquiraz",
+      "Canindé"
+     ],
+     "correta": 3,
+     "comentario": "IPECE."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O estado de Itaitinga é",
+     "alternativas": [
+      "Bahia",
+      "Ceará",
+      "Paraíba",
+      "Sergipe",
+      "Alagoas"
+     ],
+     "correta": 1,
+     "comentario": "CE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Três quartos de 200 são",
+     "alternativas": [
+      "120",
+      "75",
+      "150",
+      "50",
+      "175"
+     ],
+     "correta": 2,
+     "comentario": "200 x 0,75."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A negação de “Se estudo, então passo” é",
+     "alternativas": [
+      "Estudo e não passo.",
+      "Não estudo ou passo.",
+      "Não estudo e passo.",
+      "Se não estudo, não passo.",
+      "Se passo, estudo."
+     ],
+     "correta": 0,
+     "comentario": "p e não q."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O próximo termo de 1, 4, 9, 16 é",
+     "alternativas": [
+      "36",
+      "25",
+      "20",
+      "24",
+      "32"
+     ],
+     "correta": 1,
+     "comentario": "Quadrados."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A média ponderada de 6 (peso 1) e 9 (peso 2) é",
+     "alternativas": [
+      "7,5",
+      "9",
+      "7",
+      "8",
+      "8,5"
+     ],
+     "correta": 3,
+     "comentario": "24 / 3."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "2 horas e meia correspondem a",
+     "alternativas": [
+      "120 minutos",
+      "150 minutos",
+      "250 minutos",
+      "130 minutos",
+      "180 minutos"
+     ],
+     "correta": 1,
+     "comentario": "120 + 30."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "No LibreOffice, o programa de planilhas é o",
+     "alternativas": [
+      "Calc",
+      "Writer",
+      "Base",
+      "Impress",
+      "Draw"
+     ],
+     "correta": 0,
+     "comentario": "Planilhas."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "CC em um e-mail significa enviar",
+     "alternativas": [
+      "resposta automática",
+      "rascunho",
+      "cópia visível aos demais",
+      "apenas anexo",
+      "cópia oculta"
+     ],
+     "correta": 2,
+     "comentario": "Com cópia."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Um programa que se disfarça de legítimo para enganar é",
+     "alternativas": [
+      "driver",
+      "trojan",
+      "compactador",
+      "backup",
+      "navegador"
+     ],
+     "correta": 1,
+     "comentario": "Cavalo de troia."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "A integridade da informação significa que ela",
+     "alternativas": [
+      "é secreta para todos",
+      "está impressa",
+      "foi apagada",
+      "está sempre pública",
+      "não foi alterada indevidamente"
+     ],
+     "correta": 4,
+     "comentario": "Princípio."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Permissão “somente leitura” em arquivo na nuvem permite",
+     "alternativas": [
+      "alterar o texto",
+      "renomear livremente",
+      "mudar o dono",
+      "apagar",
+      "visualizar sem editar"
+     ],
+     "correta": 4,
+     "comentario": "Permissões."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Para o ECA, adolescente é a pessoa entre",
+     "alternativas": [
+      "12 e 21 anos",
+      "10 e 16 anos",
+      "13 e 17 anos incompletos",
+      "12 e 18 anos",
+      "14 e 21 anos"
+     ],
+     "correta": 3,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ato infracional é a conduta",
+     "alternativas": [
+      "sem previsão legal",
+      "civil sem lei",
+      "apenas de indisciplina escolar",
+      "de qualquer adulto",
+      "descrita como crime ou contravenção penal"
+     ],
+     "correta": 4,
+     "comentario": "Art. 103."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ao ato infracional praticado por criança aplicam-se",
+     "alternativas": [
+      "medidas de proteção",
+      "prisão preventiva",
+      "penas de reclusão",
+      "multas ao menor",
+      "medidas socioeducativas de internação"
+     ],
+     "correta": 0,
+     "comentario": "Art. 105."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "É medida socioeducativa",
+     "alternativas": [
+      "banimento",
+      "prisão temporária",
+      "detenção",
+      "reclusão",
+      "liberdade assistida"
+     ],
+     "correta": 4,
+     "comentario": "Art. 112."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A internação, como medida, não excede",
+     "alternativas": [
+      "três anos",
+      "nove anos",
+      "cinco anos",
+      "trinta anos",
+      "um ano"
+     ],
+     "correta": 0,
+     "comentario": "Art. 121, § 3º."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O adolescente só pode ser privado da liberdade em flagrante de ato infracional ou por",
+     "alternativas": [
+      "pedido do vizinho",
+      "decisão da escola",
+      "suspeita genérica",
+      "ordem escrita e fundamentada da autoridade judiciária",
+      "ordem do prefeito"
+     ],
+     "correta": 3,
+     "comentario": "Art. 106."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Na Lei de Drogas, o porte para consumo pessoal é tratado no artigo",
+     "alternativas": [
+      "28",
+      "37",
+      "40",
+      "35",
+      "33"
+     ],
+     "correta": 0,
+     "comentario": "Art. 28."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Associar-se duas ou mais pessoas para o tráfico é conduta do artigo",
+     "alternativas": [
+      "44",
+      "30",
+      "50",
+      "35",
+      "28"
+     ],
+     "correta": 3,
+     "comentario": "Art. 35."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O art. 28 não prevê como medida a",
+     "alternativas": [
+      "medida educativa de comparecimento a curso",
+      "multa como garantia do cumprimento",
+      "advertência sobre os efeitos",
+      "pena de prisão",
+      "prestação de serviços à comunidade"
+     ],
+     "correta": 3,
+     "comentario": "Não há privação de liberdade."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 7.716 pune crimes resultantes de preconceito de",
+     "alternativas": [
+      "time de futebol",
+      "profissão",
+      "raça, cor, etnia, religião ou procedência nacional",
+      "opinião sobre filmes",
+      "altura"
+     ],
+     "correta": 2,
+     "comentario": "Art. 1º."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O crime de racismo, segundo a Constituição, é",
+     "alternativas": [
+      "prescritível em dois anos",
+      "infração administrativa",
+      "inafiançável e imprescritível",
+      "anistiável por decreto municipal",
+      "afiançável"
+     ],
+     "correta": 2,
+     "comentario": "Art. 5º, XLII."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Pela Lei 13.869, pode cometer abuso de autoridade",
+     "alternativas": [
+      "qualquer agente público, servidor ou não",
+      "somente policial federal",
+      "somente juiz",
+      "somente militar",
+      "apenas quem é eleito"
+     ],
+     "correta": 0,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A divergência na interpretação da lei ou na avaliação de fatos e provas",
+     "alternativas": [
+      "não configura abuso de autoridade",
+      "sempre configura abuso",
+      "é contravenção",
+      "é crime hediondo",
+      "gera prisão imediata"
+     ],
+     "correta": 0,
+     "comentario": "Art. 1º, § 2º."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Constranger o preso a exibir o corpo à curiosidade pública é",
+     "alternativas": [
+      "exercício regular de direito",
+      "mera infração de trânsito",
+      "fato atípico",
+      "abuso de autoridade",
+      "procedimento padrão"
+     ],
+     "correta": 3,
+     "comentario": "Art. 13, I."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 9.605 permite responsabilizar penalmente",
+     "alternativas": [
+      "ninguém, só há multa",
+      "somente pessoas físicas",
+      "pessoas físicas e jurídicas",
+      "somente órgãos públicos estrangeiros",
+      "apenas o proprietário rural"
+     ],
+     "correta": 2,
+     "comentario": "Arts. 2º e 3º."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Praticar maus-tratos contra animais é",
+     "alternativas": [
+      "fato permitido",
+      "crime ambiental",
+      "crime eleitoral",
+      "infração de trânsito",
+      "apenas falta de educação"
+     ],
+     "correta": 1,
+     "comentario": "Art. 32."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Pelo CTB, dirigir sob influência de álcool pode configurar",
+     "alternativas": [
+      "infração leve",
+      "apenas advertência verbal",
+      "fato permitido até certo horário",
+      "somente ilícito civil",
+      "infração gravíssima e, em certas condições, crime"
+     ],
+     "correta": 4,
+     "comentario": "Arts. 165 e 306."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Segundo o CTB, a sinalização que prevalece sobre as demais é",
+     "alternativas": [
+      "a ordem do agente de trânsito",
+      "o semáforo",
+      "a placa",
+      "a faixa no chão",
+      "o costume local"
+     ],
+     "correta": 0,
+     "comentario": "Art. 89, I."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 13.022 permite à guarda, diante de flagrante delito,",
+     "alternativas": [
+      "julgar o autor",
+      "arquivar o caso",
+      "soltar por conta própria",
+      "aplicar pena",
+      "encaminhar o autor ao delegado, preservando o local quando necessário"
+     ],
+     "correta": 4,
+     "comentario": "Art. 5º, XIV."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A Lei 13.022 veda que as guardas",
+     "alternativas": [
+      "sejam uniformizadas",
+      "fiquem sujeitas a regulamentos disciplinares militares",
+      "colaborem com outros órgãos",
+      "atuem preventivamente",
+      "protejam escolas"
+     ],
+     "correta": 1,
+     "comentario": "Art. 14, parágrafo único."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "questoes": [
+    {
+     "numero": 1,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Chegar ao fim de um plano não significa saber tudo. Significa conhecer melhor o que ainda precisa de atenção.”",
+     "enunciado": "Para o texto, concluir um plano permite",
+     "alternativas": [
+      "identificar o que ainda deve ser estudado",
+      "saber tudo",
+      "parar de estudar",
+      "ignorar os erros",
+      "garantir aprovação"
+     ],
+     "correta": 0,
+     "comentario": "Segunda frase."
+    },
+    {
+     "numero": 2,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Chegar ao fim de um plano não significa saber tudo. Significa conhecer melhor o que ainda precisa de atenção.”",
+     "enunciado": "“Melhor”, em “conhecer melhor”, é",
+     "alternativas": [
+      "substantivo",
+      "preposição",
+      "advérbio",
+      "pronome",
+      "adjetivo"
+     ],
+     "correta": 2,
+     "comentario": "Modifica o verbo."
+    },
+    {
+     "numero": 3,
+     "materia": "Língua Portuguesa",
+     "textoBase": "“Chegar ao fim de um plano não significa saber tudo. Significa conhecer melhor o que ainda precisa de atenção.”",
+     "enunciado": "A repetição de “Significa” serve para",
+     "alternativas": [
+      "marcar tempo passado",
+      "contrapor o que é ao que não é",
+      "criar dúvida",
+      "indicar erro",
+      "expressar ordem"
+     ],
+     "correta": 1,
+     "comentario": "Contraste."
+    },
+    {
+     "numero": 4,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Assinale a concordância correta.",
+     "alternativas": [
+      "Vai fazer três anos, e vão fazer frio.",
+      "Segue anexo as certidões.",
+      "Fazem muito calor.",
+      "Seguem anexas as certidões.",
+      "Os guarda chegaram."
+     ],
+     "correta": 3,
+     "comentario": "Anexas concorda com certidões."
+    },
+    {
+     "numero": 5,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A crase é correta em",
+     "alternativas": [
+      "Fiquei à espera.",
+      "Vendeu à prazo.",
+      "Fiquei à esperar.",
+      "Andou à passos lentos.",
+      "Dirigiu-se à Vossa Senhoria."
+     ],
+     "correta": 0,
+     "comentario": "Locução feminina."
+    },
+    {
+     "numero": 6,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A regência correta é",
+     "alternativas": [
+      "Este é o cargo em que aspiro.",
+      "Este é o cargo que aspiro, no sentido de desejar.",
+      "Este é o cargo a que aspiro.",
+      "Este é o cargo de que aspiro.",
+      "Este é o cargo cujo aspiro."
+     ],
+     "correta": 2,
+     "comentario": "Aspirar a."
+    },
+    {
+     "numero": 7,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "A colocação correta é",
+     "alternativas": [
+      "Não far-se-á a chamada.",
+      "Se fará a chamada.",
+      "Far-se-á a chamada.",
+      "Fará-se a chamada.",
+      "Fará a chamada-se."
+     ],
+     "correta": 2,
+     "comentario": "Mesóclise no futuro."
+    },
+    {
+     "numero": 8,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "É proparoxítona",
+     "alternativas": [
+      "feliz",
+      "público",
+      "papel",
+      "escola",
+      "urubu"
+     ],
+     "correta": 1,
+     "comentario": "Pú-bli-co."
+    },
+    {
+     "numero": 9,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O uso correto da vírgula é",
+     "alternativas": [
+      "Estudei muito e, hoje.",
+      "Eu, estudei.",
+      "O candidato, estudou.",
+      "Estudei muito; hoje, descanso.",
+      "Estudei, muito hoje."
+     ],
+     "correta": 3,
+     "comentario": "Adjunto deslocado."
+    },
+    {
+     "numero": 10,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "O sinônimo de “êxito” é",
+     "alternativas": [
+      "dúvida",
+      "saída de emergência",
+      "fracasso",
+      "atraso",
+      "sucesso"
+     ],
+     "correta": 4,
+     "comentario": "Bom resultado."
+    },
+    {
+     "numero": 11,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Seção”, no sentido de setor, difere de “sessão”, que é",
+     "alternativas": [
+      "divisão",
+      "corte",
+      "lista",
+      "doação",
+      "reunião"
+     ],
+     "correta": 4,
+     "comentario": "Homófonos."
+    },
+    {
+     "numero": 12,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Há sentido figurado em",
+     "alternativas": [
+      "Mergulhei nos estudos.",
+      "Fiz a prova.",
+      "Li o edital.",
+      "Mergulhei na piscina.",
+      "Abri o livro."
+     ],
+     "correta": 0,
+     "comentario": "Metáfora."
+    },
+    {
+     "numero": 13,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Em “Estudou tanto que passou”, há",
+     "alternativas": [
+      "consequência",
+      "causa",
+      "concessão",
+      "finalidade",
+      "condição"
+     ],
+     "correta": 0,
+     "comentario": "“Tanto que”."
+    },
+    {
+     "numero": 14,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "Está correta",
+     "alternativas": [
+      "privilégeo",
+      "previlégeo",
+      "privilégio",
+      "previlégio",
+      "privelégio"
+     ],
+     "correta": 2,
+     "comentario": "Privilégio."
+    },
+    {
+     "numero": 15,
+     "materia": "Língua Portuguesa",
+     "textoBase": null,
+     "enunciado": "“Aprovaram o candidato” tem sujeito",
+     "alternativas": [
+      "simples",
+      "paciente",
+      "composto",
+      "inexistente",
+      "indeterminado"
+     ],
+     "correta": 4,
+     "comentario": "Verbo na 3ª do plural sem referente."
+    },
+    {
+     "numero": 16,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O ano de criação de Itaitinga é",
+     "alternativas": [
+      "1992",
+      "1991",
+      "1989",
+      "1994",
+      "1997"
+     ],
+     "correta": 0,
+     "comentario": "1992."
+    },
+    {
+     "numero": 17,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Itaitinga surgiu do desmembramento de",
+     "alternativas": [
+      "Aquiraz",
+      "Pacatuba",
+      "Eusébio",
+      "Guaiúba",
+      "Maracanaú"
+     ],
+     "correta": 1,
+     "comentario": "IBGE."
+    },
+    {
+     "numero": 18,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O antigo nome associado é",
+     "alternativas": [
+      "Itans",
+      "Itaiçaba",
+      "Itapipoca",
+      "Itarema",
+      "Itapó"
+     ],
+     "correta": 4,
+     "comentario": "IBGE."
+    },
+    {
+     "numero": 19,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "Não faz limite com Itaitinga, segundo o IPECE,",
+     "alternativas": [
+      "Pacatuba",
+      "Eusébio",
+      "Horizonte",
+      "Aquiraz",
+      "Caucaia"
+     ],
+     "correta": 4,
+     "comentario": "Os demais constam."
+    },
+    {
+     "numero": 20,
+     "materia": "Itaitinga",
+     "textoBase": null,
+     "enunciado": "O significado atribuído ao nome é",
+     "alternativas": [
+      "pedra de cor branca",
+      "peixe pequeno",
+      "mata fechada",
+      "rio escuro",
+      "terra alta"
+     ],
+     "correta": 0,
+     "comentario": "IPECE."
+    },
+    {
+     "numero": 21,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "De 50 questões, acertar 35 corresponde a",
+     "alternativas": [
+      "35%",
+      "75%",
+      "65%",
+      "70%",
+      "60%"
+     ],
+     "correta": 3,
+     "comentario": "35 / 50."
+    },
+    {
+     "numero": 22,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "A negação de “Nenhum guarda faltou” é",
+     "alternativas": [
+      "Algum guarda não faltou.",
+      "Nenhum guarda veio.",
+      "Algum guarda faltou.",
+      "Todos faltaram.",
+      "Todos vieram."
+     ],
+     "correta": 2,
+     "comentario": "Nega “nenhum”."
+    },
+    {
+     "numero": 23,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "O 4º termo da PG 2, 6, 18, ... é",
+     "alternativas": [
+      "24",
+      "48",
+      "54",
+      "36",
+      "72"
+     ],
+     "correta": 2,
+     "comentario": "x 3."
+    },
+    {
+     "numero": 24,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Se 3 canetas custam R$ 7,50, 5 custam",
+     "alternativas": [
+      "R$ 11,50",
+      "R$ 12,00",
+      "R$ 12,50",
+      "R$ 10,00",
+      "R$ 15,00"
+     ],
+     "correta": 2,
+     "comentario": "2,50 cada."
+    },
+    {
+     "numero": 25,
+     "materia": "Raciocínio Lógico",
+     "textoBase": null,
+     "enunciado": "Duas moedas lançadas: a chance de duas caras é",
+     "alternativas": [
+      "1/2",
+      "1/4",
+      "1/3",
+      "3/4",
+      "1/8"
+     ],
+     "correta": 1,
+     "comentario": "1/2 x 1/2."
+    },
+    {
+     "numero": 26,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Ctrl + P normalmente abre a",
+     "alternativas": [
+      "impressão",
+      "pesquisa",
+      "lixeira",
+      "calculadora",
+      "pasta"
+     ],
+     "correta": 0,
+     "comentario": "Print."
+    },
+    {
+     "numero": 27,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Autenticação multifator combina",
+     "alternativas": [
+      "dois navegadores",
+      "fatores diferentes, como senha e código no celular",
+      "duas senhas iguais",
+      "dois monitores",
+      "dois usuários"
+     ],
+     "correta": 1,
+     "comentario": "MFA."
+    },
+    {
+     "numero": 28,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "Cookies são",
+     "alternativas": [
+      "planilhas",
+      "pequenos dados que sites guardam no navegador",
+      "cabos de rede",
+      "vírus obrigatoriamente",
+      "peças do computador"
+     ],
+     "correta": 1,
+     "comentario": "Conceito."
+    },
+    {
+     "numero": 29,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "A função =MÉDIA(2;4;6) retorna",
+     "alternativas": [
+      "12",
+      "2",
+      "4",
+      "3",
+      "6"
+     ],
+     "correta": 2,
+     "comentario": "12 / 3."
+    },
+    {
+     "numero": 30,
+     "materia": "Informática",
+     "textoBase": null,
+     "enunciado": "O princípio de que só autorizados acessam a informação é",
+     "alternativas": [
+      "redundância",
+      "auditoria",
+      "compactação",
+      "disponibilidade",
+      "confidencialidade"
+     ],
+     "correta": 4,
+     "comentario": "Conceito."
+    },
+    {
+     "numero": 31,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O princípio da eficiência está no artigo da Constituição",
+     "alternativas": [
+      "182",
+      "144",
+      "5",
+      "18",
+      "37"
+     ],
+     "correta": 4,
+     "comentario": "Art. 37."
+    },
+    {
+     "numero": 32,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A segurança viária é tratada no art. 144, no parágrafo",
+     "alternativas": [
+      "1",
+      "4",
+      "2",
+      "10",
+      "6"
+     ],
+     "correta": 3,
+     "comentario": "§ 10."
+    },
+    {
+     "numero": 33,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Ato ilegal é retirado por",
+     "alternativas": [
+      "delegação",
+      "revogação",
+      "caducidade do mandato",
+      "anulação",
+      "plebiscito"
+     ],
+     "correta": 3,
+     "comentario": "Conceito."
+    },
+    {
+     "numero": 34,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O poder de editar decretos para fiel execução das leis é",
+     "alternativas": [
+      "disciplinar",
+      "hierárquico",
+      "regulamentar",
+      "de polícia",
+      "judicial"
+     ],
+     "correta": 2,
+     "comentario": "Chefe do Executivo."
+    },
+    {
+     "numero": 35,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Dar ordens e fiscalizar subordinados decorre do poder",
+     "alternativas": [
+      "constituinte",
+      "legislativo",
+      "regulamentar",
+      "hierárquico",
+      "de polícia"
+     ],
+     "correta": 3,
+     "comentario": "Hierarquia."
+    },
+    {
+     "numero": 36,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Exigir vantagem indevida em razão da função é",
+     "alternativas": [
+      "prevaricação",
+      "concussão",
+      "desacato",
+      "corrupção passiva",
+      "peculato"
+     ],
+     "correta": 1,
+     "comentario": "Art. 316."
+    },
+    {
+     "numero": 37,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Subtrair sem violência é",
+     "alternativas": [
+      "extorsão",
+      "latrocínio",
+      "estelionato",
+      "furto",
+      "roubo"
+     ],
+     "correta": 3,
+     "comentario": "Art. 155."
+    },
+    {
+     "numero": 38,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Repelir agressão injusta e atual, com moderação, é",
+     "alternativas": [
+      "crime culposo",
+      "estado de necessidade",
+      "arrependimento eficaz",
+      "erro de tipo",
+      "legítima defesa"
+     ],
+     "correta": 4,
+     "comentario": "Art. 25."
+    },
+    {
+     "numero": 39,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Com indiciado solto, o prazo geral do inquérito no CPP é de",
+     "alternativas": [
+      "30 dias",
+      "10 dias",
+      "180 dias",
+      "90 dias",
+      "5 dias"
+     ],
+     "correta": 0,
+     "comentario": "Art. 10."
+    },
+    {
+     "numero": 40,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Quem é perseguido logo após o crime, em situação que faça presumir a autoria, está em",
+     "alternativas": [
+      "prisão temporária",
+      "cumprimento de pena",
+      "liberdade provisória",
+      "flagrante",
+      "prisão civil"
+     ],
+     "correta": 3,
+     "comentario": "Art. 302, III."
+    },
+    {
+     "numero": 41,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "O vestígio coletado deve seguir a",
+     "alternativas": [
+      "cadeia de custódia",
+      "ordem de serviço escolar",
+      "lista eleitoral",
+      "fila de licitação",
+      "tabela de multas"
+     ],
+     "correta": 0,
+     "comentario": "Art. 158-A."
+    },
+    {
+     "numero": 42,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A competência principal das guardas envolve",
+     "alternativas": [
+      "polícia judiciária",
+      "proteção municipal preventiva",
+      "controle de fronteiras",
+      "julgamento de infrações penais",
+      "investigação de homicídios"
+     ],
+     "correta": 1,
+     "comentario": "Lei 13.022."
+    },
+    {
+     "numero": 43,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Violência que controla bens e dinheiro da mulher é",
+     "alternativas": [
+      "moral",
+      "física",
+      "institucional",
+      "patrimonial",
+      "sexual"
+     ],
+     "correta": 3,
+     "comentario": "Lei 11.340."
+    },
+    {
+     "numero": 44,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Criança, para o ECA, tem",
+     "alternativas": [
+      "menos de 14 anos",
+      "menos de 12 anos",
+      "menos de 10 anos",
+      "menos de 16 anos",
+      "menos de 18 anos"
+     ],
+     "correta": 1,
+     "comentario": "Art. 2º."
+    },
+    {
+     "numero": 45,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Vender drogas sem autorização é",
+     "alternativas": [
+      "receptação",
+      "tráfico",
+      "contrabando de armas",
+      "estelionato",
+      "porte para consumo"
+     ],
+     "correta": 1,
+     "comentario": "Art. 33."
+    },
+    {
+     "numero": 46,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Impedir o acesso de alguém a estabelecimento comercial por causa da cor é",
+     "alternativas": [
+      "crime de racismo",
+      "direito do comerciante",
+      "mera grosseria",
+      "infração de trânsito",
+      "fato atípico"
+     ],
+     "correta": 0,
+     "comentario": "Lei 7.716, art. 5º."
+    },
+    {
+     "numero": 47,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Porte ilegal de arma é tratado na lei",
+     "alternativas": [
+      "8.069/1990",
+      "9.605/1998",
+      "11.340/2006",
+      "13.869/2019",
+      "10.826/2003"
+     ],
+     "correta": 4,
+     "comentario": "Estatuto do Desarmamento."
+    },
+    {
+     "numero": 48,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Para haver crime de abuso de autoridade exige-se",
+     "alternativas": [
+      "divergência de interpretação",
+      "simples erro",
+      "finalidade específica prevista na lei",
+      "resultado morte",
+      "mera reclamação"
+     ],
+     "correta": 2,
+     "comentario": "Art. 1º, § 1º."
+    },
+    {
+     "numero": 49,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "Destruir floresta de preservação permanente é tratado na lei",
+     "alternativas": [
+      "13.022/2014",
+      "7.716/1989",
+      "10.826/2003",
+      "11.343/2006",
+      "9.605/1998"
+     ],
+     "correta": 4,
+     "comentario": "Art. 38."
+    },
+    {
+     "numero": 50,
+     "materia": "Conhecimentos Específicos",
+     "textoBase": null,
+     "enunciado": "A postura ética com o cidadão exige",
+     "alternativas": [
+      "recusar informações públicas",
+      "ironia",
+      "favorecer conhecidos",
+      "respeito e tratamento igualitário",
+      "discriminar"
+     ],
+     "correta": 3,
+     "comentario": "Ética."
+    }
+   ]
+  }
+ ]
+}

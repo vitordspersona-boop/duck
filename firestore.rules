@@ -1,0 +1,488 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Shared Hardened Primitives ---
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidOptionalId(id) {
+      return id is string && id.size() <= 128 && id.matches('^$|^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidInviteCode(code) {
+      return code is string && code.size() >= 6 && code.size() <= 12 && code.matches('^[A-Z0-9]+$');
+    }
+
+    function isValidHexColor(color) {
+      return color is string && color.size() == 7 && color.matches('^#[0-9A-Fa-f]{6}$');
+    }
+
+    function isValidDateKey(dateKey) {
+      return dateKey is string && dateKey.size() == 10 && dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isSpaceMemberData(spaceData) {
+      return isSignedIn() && (
+        spaceData.ownerUid == request.auth.uid ||
+        spaceData.partnerUid == request.auth.uid
+      );
+    }
+
+    function isSpaceMember(spaceId) {
+      return isSpaceMemberData(
+        get(/databases/$(database)/documents/spaces/$(spaceId)).data
+      );
+    }
+
+    // --- Validation Blueprints ---
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'activeSpaceId', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'activeSpaceId', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && isValidOptionalId(data.activeSpaceId)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudySpace(data, spaceId) {
+      return data.keys().hasAll([
+          'id', 'name', 'ownerUid', 'partnerUid',
+          'partner1Name', 'partner2Name',
+          'partner1WeeklyGoalMinutes', 'partner2WeeklyGoalMinutes',
+          'inviteCode', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'name', 'ownerUid', 'partnerUid',
+          'partner1Name', 'partner2Name',
+          'partner1WeeklyGoalMinutes', 'partner2WeeklyGoalMinutes',
+          'partner1Color', 'partner2Color',
+          'inviteCode', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == spaceId
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && isValidId(data.ownerUid)
+        && isValidOptionalId(data.partnerUid)
+        && data.partner1Name is string && data.partner1Name.size() >= 1 && data.partner1Name.size() <= 40
+        && data.partner2Name is string && data.partner2Name.size() >= 1 && data.partner2Name.size() <= 40
+        && data.partner1WeeklyGoalMinutes is int && data.partner1WeeklyGoalMinutes >= 60 && data.partner1WeeklyGoalMinutes <= 6000
+        && data.partner2WeeklyGoalMinutes is int && data.partner2WeeklyGoalMinutes >= 60 && data.partner2WeeklyGoalMinutes <= 6000
+        && (!('partner1Color' in data) || isValidHexColor(data.partner1Color))
+        && (!('partner2Color' in data) || isValidHexColor(data.partner2Color))
+        && isValidInviteCode(data.inviteCode)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidInviteCodeDoc(data, inviteCode) {
+      return data.keys().hasAll(['code', 'spaceId', 'ownerUid', 'createdAt'])
+        && data.keys().hasOnly(['code', 'spaceId', 'ownerUid', 'createdAt'])
+        && isValidInviteCode(data.code) && data.code == inviteCode
+        && isValidId(data.spaceId)
+        && isValidId(data.ownerUid) && data.ownerUid == request.auth.uid
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSubject(data, spaceId, subjectId) {
+      return data.keys().hasAll([
+          'id', 'spaceId', 'name', 'category', 'color',
+          'assignedTo', 'weeklyGoalMinutes', 'archived',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'spaceId', 'name', 'category', 'color',
+          'assignedTo', 'weeklyGoalMinutes', 'archived',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.id is string && data.id == subjectId
+        && data.spaceId is string && data.spaceId == spaceId
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 60
+        && data.category is string && data.category.size() >= 1 && data.category.size() <= 40
+        && isValidHexColor(data.color)
+        && data.assignedTo is string && data.assignedTo in ['partner1', 'partner2', 'both']
+        && data.weeklyGoalMinutes is int && data.weeklyGoalMinutes >= 0 && data.weeklyGoalMinutes <= 3000
+        && data.archived is bool
+        && isValidId(data.createdBy)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudySession(data, spaceId, sessionId) {
+      return data.keys().hasAll([
+          'id', 'spaceId', 'subjectId', 'subjectName',
+          'partnerKey', 'durationMinutes', 'dateKey',
+          'notes', 'source', 'createdBy', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'spaceId', 'subjectId', 'subjectName',
+          'partnerKey', 'durationMinutes', 'dateKey',
+          'notes', 'source', 'createdBy', 'createdAt'
+        ])
+        && data.id is string && data.id == sessionId
+        && data.spaceId is string && data.spaceId == spaceId
+        && isValidId(data.subjectId)
+        && data.subjectName is string && data.subjectName.size() >= 1 && data.subjectName.size() <= 60
+        && data.partnerKey is string && data.partnerKey in ['partner1', 'partner2']
+        && data.durationMinutes is int && data.durationMinutes >= 1 && data.durationMinutes <= 720
+        && isValidDateKey(data.dateKey)
+        && data.notes is string && data.notes.size() <= 300
+        && data.source is string && data.source in ['timer', 'manual']
+        && isValidId(data.createdBy)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidActiveTimer(data, spaceId, partnerKey) {
+      return data.keys().hasAll([
+          'partnerKey', 'spaceId', 'subjectId', 'subjectName',
+          'mode', 'status', 'startedAtMs', 'accumulatedSeconds',
+          'notes', 'updatedBy', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'partnerKey', 'spaceId', 'subjectId', 'subjectName',
+          'mode', 'status', 'startedAtMs', 'accumulatedSeconds',
+          'notes', 'updatedBy', 'updatedAt'
+        ])
+        && partnerKey in ['partner1', 'partner2']
+        && data.partnerKey is string && data.partnerKey == partnerKey
+        && data.spaceId is string && data.spaceId == spaceId
+        && isValidOptionalId(data.subjectId)
+        && data.subjectName is string && data.subjectName.size() <= 60
+        && data.mode is string && data.mode in ['stopwatch', 'pomodoro25', 'pomodoro50']
+        && data.status is string && data.status in ['idle', 'running', 'paused']
+        && data.startedAtMs is int && data.startedAtMs >= 0
+        && data.accumulatedSeconds is int && data.accumulatedSeconds >= 0 && data.accumulatedSeconds <= 86400
+        && data.notes is string && data.notes.size() <= 300
+        && isValidId(data.updatedBy) && data.updatedBy == request.auth.uid
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidScheduleProgress(data, spaceId, partnerKey) {
+      return data.keys().hasAll(['partnerKey', 'spaceId', 'completedKeys', 'updatedBy', 'updatedAt'])
+        && data.keys().hasOnly(['partnerKey', 'spaceId', 'completedKeys', 'updatedBy', 'updatedAt'])
+        && partnerKey in ['partner1', 'partner2']
+        && data.partnerKey is string && data.partnerKey == partnerKey
+        && data.spaceId is string && data.spaceId == spaceId
+        && data.completedKeys is list
+        && data.completedKeys.size() <= 90
+        && (data.completedKeys.size() == 0 || (data.completedKeys[0] is string && data.completedKeys[0].size() <= 24))
+        && isValidId(data.updatedBy) && data.updatedBy == request.auth.uid
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSimuladoAttempt(data, spaceId, attemptId) {
+      return data.keys().hasAll([
+          'id', 'spaceId', 'simuladoId', 'partnerKey',
+          'totalCorrect', 'totalQuestions', 'weightedScore', 'maxWeightedScore',
+          'passedMinimums', 'especificosCorrect', 'portuguesCorrect',
+          'logicaCorrect', 'informaticaCorrect', 'itaitingaCorrect',
+          'durationSeconds', 'dateKey', 'answers', 'createdBy', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'spaceId', 'simuladoId', 'partnerKey',
+          'totalCorrect', 'totalQuestions', 'weightedScore', 'maxWeightedScore',
+          'passedMinimums', 'especificosCorrect', 'portuguesCorrect',
+          'logicaCorrect', 'informaticaCorrect', 'itaitingaCorrect',
+          'durationSeconds', 'dateKey', 'answers', 'createdBy', 'createdAt'
+        ])
+        && data.id is string && data.id == attemptId
+        && data.spaceId is string && data.spaceId == spaceId
+        && data.simuladoId is int && data.simuladoId >= 1 && data.simuladoId <= 8
+        && data.partnerKey is string && data.partnerKey in ['partner1', 'partner2']
+        && data.totalCorrect is int && data.totalCorrect >= 0 && data.totalCorrect <= 50
+        && data.totalQuestions is int && data.totalQuestions >= 1 && data.totalQuestions <= 50
+        && data.weightedScore is int && data.weightedScore >= 0 && data.weightedScore <= 70
+        && data.maxWeightedScore is int && data.maxWeightedScore >= 1 && data.maxWeightedScore <= 70
+        && data.passedMinimums is bool
+        && data.especificosCorrect is int && data.especificosCorrect >= 0 && data.especificosCorrect <= 20
+        && data.portuguesCorrect is int && data.portuguesCorrect >= 0 && data.portuguesCorrect <= 15
+        && data.logicaCorrect is int && data.logicaCorrect >= 0 && data.logicaCorrect <= 5
+        && data.informaticaCorrect is int && data.informaticaCorrect >= 0 && data.informaticaCorrect <= 5
+        && data.itaitingaCorrect is int && data.itaitingaCorrect >= 0 && data.itaitingaCorrect <= 5
+        && data.durationSeconds is int && data.durationSeconds >= 0 && data.durationSeconds <= 36000
+        && isValidDateKey(data.dateKey)
+        && data.answers is list && data.answers.size() == 50 && data.answers[0] is int
+        && isValidId(data.createdBy)
+        && data.createdAt is timestamp;
+    }
+
+    // --- Collection: /users/{userId} (PII Isolated, Owner Only) ---
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'activeSpaceId', 'updatedAt']);
+
+      allow delete: if false;
+    }
+
+    // --- Collection: /invites/{inviteCode} (Get-Only Lookup) ---
+    match /invites/{inviteCode} {
+      allow get: if isVerifiedUser() && isValidInviteCode(inviteCode);
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidInviteCode(inviteCode)
+        && isValidInviteCodeDoc(incoming(), inviteCode)
+        && incoming().createdAt == request.time
+        && getAfter(/databases/$(database)/documents/spaces/$(incoming().spaceId)).data.ownerUid == request.auth.uid
+        && getAfter(/databases/$(database)/documents/spaces/$(incoming().spaceId)).data.inviteCode == inviteCode;
+
+      allow update: if false;
+
+      allow delete: if isVerifiedUser()
+        && isValidInviteCode(inviteCode)
+        && existing().ownerUid == request.auth.uid;
+    }
+
+    // --- Collection: /spaces/{spaceId} ---
+    match /spaces/{spaceId} {
+      allow get: if isSignedIn() && isValidId(spaceId) && isSpaceMemberData(existing());
+      allow list: if isSignedIn() && (
+        resource.data.ownerUid == request.auth.uid ||
+        resource.data.partnerUid == request.auth.uid
+      );
+
+      allow create: if isVerifiedUser()
+        && isValidId(spaceId)
+        && isValidStudySpace(incoming(), spaceId)
+        && incoming().ownerUid == request.auth.uid
+        && incoming().partnerUid == ''
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && getAfter(/databases/$(database)/documents/invites/$(incoming().inviteCode)).data.spaceId == spaceId
+        && getAfter(/databases/$(database)/documents/invites/$(incoming().inviteCode)).data.ownerUid == request.auth.uid;
+
+      allow update: if isVerifiedUser()
+        && isValidId(spaceId)
+        && isValidStudySpace(incoming(), spaceId)
+        && incoming().id == existing().id
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Space member updates names, title, or weekly goals
+          (
+            isSpaceMemberData(existing())
+            && incoming().partnerUid == existing().partnerUid
+            && incoming().inviteCode == existing().inviteCode
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'partner1Name', 'partner2Name',
+              'partner1WeeklyGoalMinutes', 'partner2WeeklyGoalMinutes',
+              'partner1Color', 'partner2Color',
+              'updatedAt'
+            ])
+          )
+          // Action 2: Invited partner joins an open space using its invite record
+          || (
+            existing().partnerUid == ''
+            && existing().ownerUid != request.auth.uid
+            && incoming().partnerUid == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly(['partnerUid', 'updatedAt'])
+            && exists(/databases/$(database)/documents/invites/$(existing().inviteCode))
+            && get(/databases/$(database)/documents/invites/$(existing().inviteCode)).data.spaceId == spaceId
+          )
+          // Action 3: Owner unlinks partner
+          || (
+            existing().ownerUid == request.auth.uid
+            && existing().partnerUid != ''
+            && incoming().partnerUid == ''
+            && incoming().diff(existing()).affectedKeys().hasOnly(['partnerUid', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isVerifiedUser()
+        && isValidId(spaceId)
+        && existing().ownerUid == request.auth.uid;
+
+      // --- Subcollection: /spaces/{spaceId}/subjects/{subjectId} ---
+      match /subjects/{subjectId} {
+        allow get: if isSignedIn() && isValidId(spaceId) && isValidId(subjectId) && isSpaceMember(spaceId);
+        allow list: if isSignedIn() && isSpaceMember(spaceId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(subjectId)
+          && isValidSubject(incoming(), spaceId, subjectId)
+          && incoming().createdBy == request.auth.uid
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId);
+
+        allow update: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(subjectId)
+          && isValidSubject(incoming(), spaceId, subjectId)
+          && incoming().id == existing().id
+          && incoming().spaceId == existing().spaceId
+          && incoming().createdBy == existing().createdBy
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId)
+          && (
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'category', 'color', 'assignedTo',
+              'weeklyGoalMinutes', 'archived', 'updatedAt'
+            ])
+          );
+
+        allow delete: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(subjectId)
+          && isSpaceMember(spaceId);
+      }
+
+      // --- Subcollection: /spaces/{spaceId}/sessions/{sessionId} ---
+      match /sessions/{sessionId} {
+        allow get: if isSignedIn() && isValidId(spaceId) && isValidId(sessionId) && isSpaceMember(spaceId);
+        allow list: if isSignedIn() && isSpaceMember(spaceId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(sessionId)
+          && isValidStudySession(incoming(), spaceId, sessionId)
+          && incoming().createdBy == request.auth.uid
+          && incoming().createdAt == request.time
+          && isSpaceMember(spaceId)
+          && exists(/databases/$(database)/documents/spaces/$(spaceId)/subjects/$(incoming().subjectId));
+
+        allow update: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(sessionId)
+          && isValidStudySession(incoming(), spaceId, sessionId)
+          && incoming().id == existing().id
+          && incoming().spaceId == existing().spaceId
+          && incoming().subjectId == existing().subjectId
+          && incoming().subjectName == existing().subjectName
+          && incoming().source == existing().source
+          && incoming().createdBy == existing().createdBy
+          && incoming().createdAt == existing().createdAt
+          && isSpaceMember(spaceId)
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'partnerKey', 'durationMinutes', 'dateKey', 'notes'
+          ]);
+
+        allow delete: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(sessionId)
+          && isSpaceMember(spaceId);
+      }
+
+      // --- Subcollection: /spaces/{spaceId}/activeTimers/{partnerKey} ---
+      match /activeTimers/{partnerKey} {
+        allow get: if isSignedIn() && isValidId(spaceId) && partnerKey in ['partner1', 'partner2'] && isSpaceMember(spaceId);
+        allow list: if isSignedIn() && isSpaceMember(spaceId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidActiveTimer(incoming(), spaceId, partnerKey)
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId);
+
+        allow update: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidActiveTimer(incoming(), spaceId, partnerKey)
+          && incoming().partnerKey == existing().partnerKey
+          && incoming().spaceId == existing().spaceId
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId)
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'subjectId', 'subjectName', 'mode', 'status',
+            'startedAtMs', 'accumulatedSeconds', 'notes',
+            'updatedBy', 'updatedAt'
+          ]);
+
+        allow delete: if isVerifiedUser()
+          && isValidId(spaceId)
+          && partnerKey in ['partner1', 'partner2']
+          && isSpaceMember(spaceId);
+      }
+
+      // --- Subcollection: /spaces/{spaceId}/scheduleProgress/{partnerKey} ---
+      match /scheduleProgress/{partnerKey} {
+        allow get: if isSignedIn() && isValidId(spaceId) && partnerKey in ['partner1', 'partner2'] && isSpaceMember(spaceId);
+        allow list: if isSignedIn() && isSpaceMember(spaceId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidScheduleProgress(incoming(), spaceId, partnerKey)
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId);
+
+        allow update: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidScheduleProgress(incoming(), spaceId, partnerKey)
+          && incoming().partnerKey == existing().partnerKey
+          && incoming().spaceId == existing().spaceId
+          && incoming().updatedAt == request.time
+          && isSpaceMember(spaceId)
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'completedKeys', 'updatedBy', 'updatedAt'
+          ]);
+
+        allow delete: if isVerifiedUser()
+          && isValidId(spaceId)
+          && partnerKey in ['partner1', 'partner2']
+          && isSpaceMember(spaceId);
+      }
+
+      // --- Subcollection: /spaces/{spaceId}/simuladoAttempts/{attemptId} ---
+      match /simuladoAttempts/{attemptId} {
+        allow get: if isSignedIn() && isValidId(spaceId) && isValidId(attemptId) && isSpaceMember(spaceId);
+        allow list: if isSignedIn() && isSpaceMember(spaceId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(attemptId)
+          && isValidSimuladoAttempt(incoming(), spaceId, attemptId)
+          && incoming().createdBy == request.auth.uid
+          && incoming().createdAt == request.time
+          && isSpaceMember(spaceId);
+
+        allow update: if false;
+
+        allow delete: if isVerifiedUser()
+          && isValidId(spaceId)
+          && isValidId(attemptId)
+          && isSpaceMember(spaceId);
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Nosso Estudo",
+  "description": "Monitoramento compartilhado de matérias e tempo de estudo para casais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

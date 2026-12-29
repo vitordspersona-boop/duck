@@ -1,0 +1,562 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user profile linking an authenticated Google account to their active study space.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Display name shown inside the user's own account view."
+        },
+        "activeSpaceId": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 128,
+          "pattern": "^$|^[a-zA-Z0-9_\\-]+$",
+          "description": "Currently selected shared study space ID."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": ["uid", "displayName", "activeSpaceId", "createdAt", "updatedAt"]
+    },
+    "StudySpace": {
+      "title": "StudySpace",
+      "description": "Shared couple study workspace holding names, weekly hour goals, owner and partner UIDs.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Document ID matching the space."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Workspace title."
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "UID of the creator."
+        },
+        "partnerUid": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 128,
+          "pattern": "^$|^[a-zA-Z0-9_\\-]+$",
+          "description": "UID of the joined partner, or empty string if pending."
+        },
+        "partner1Name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Display name for partner 1."
+        },
+        "partner2Name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Display name for partner 2."
+        },
+        "partner1WeeklyGoalMinutes": {
+          "type": "integer",
+          "description": "Weekly target study minutes for partner 1 (60 to 6000)."
+        },
+        "partner2WeeklyGoalMinutes": {
+          "type": "integer",
+          "description": "Weekly target study minutes for partner 2 (60 to 6000)."
+        },
+        "partner1Color": {
+          "type": "string",
+          "minLength": 7,
+          "maxLength": 7,
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Optional hex color for partner 1."
+        },
+        "partner2Color": {
+          "type": "string",
+          "minLength": 7,
+          "maxLength": 7,
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Optional hex color for partner 2."
+        },
+        "inviteCode": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 12,
+          "pattern": "^[A-Z0-9]+$",
+          "description": "Shareable alphanumeric invite code for partner login."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "ownerUid",
+        "partnerUid",
+        "partner1Name",
+        "partner2Name",
+        "partner1WeeklyGoalMinutes",
+        "partner2WeeklyGoalMinutes",
+        "inviteCode",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "InviteCode": {
+      "title": "InviteCode",
+      "description": "Direct get-only lookup mapping an invite code to its shared study space.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 12,
+          "pattern": "^[A-Z0-9]+$",
+          "description": "Invite code matching document ID."
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Target StudySpace ID."
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner UID matching the space owner."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        }
+      },
+      "required": ["code", "spaceId", "ownerUid", "createdAt"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "A study subject tracked inside a couple's shared study space.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "color": {
+          "type": "string",
+          "minLength": 7,
+          "maxLength": 7,
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "assignedTo": {
+          "type": "string",
+          "enum": ["partner1", "partner2", "both"]
+        },
+        "weeklyGoalMinutes": {
+          "type": "integer",
+          "description": "Weekly goal minutes for this subject (0 to 3000)."
+        },
+        "archived": {
+          "type": "boolean"
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "spaceId",
+        "name",
+        "category",
+        "color",
+        "assignedTo",
+        "weeklyGoalMinutes",
+        "archived",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "StudySession": {
+      "title": "StudySession",
+      "description": "Completed study session logged by timer or manual entry.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "partnerKey": {
+          "type": "string",
+          "enum": ["partner1", "partner2"]
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "description": "Session duration in minutes (1 to 720)."
+        },
+        "dateKey": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "source": {
+          "type": "string",
+          "enum": ["timer", "manual"]
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "spaceId",
+        "subjectId",
+        "subjectName",
+        "partnerKey",
+        "durationMinutes",
+        "dateKey",
+        "notes",
+        "source",
+        "createdBy",
+        "createdAt"
+      ]
+    },
+    "ActiveTimer": {
+      "title": "ActiveTimer",
+      "description": "Live stopwatch or Pomodoro state synced between both partners.",
+      "type": "object",
+      "properties": {
+        "partnerKey": {
+          "type": "string",
+          "enum": ["partner1", "partner2"]
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectId": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 128,
+          "pattern": "^$|^[a-zA-Z0-9_\\-]+$"
+        },
+        "subjectName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 60
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["stopwatch", "pomodoro25", "pomodoro50"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["idle", "running", "paused"]
+        },
+        "startedAtMs": {
+          "type": "integer",
+          "description": "Epoch milliseconds when timer last started."
+        },
+        "accumulatedSeconds": {
+          "type": "integer",
+          "description": "Elapsed seconds stored before the current run (0 to 86400)."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "partnerKey",
+        "spaceId",
+        "subjectId",
+        "subjectName",
+        "mode",
+        "status",
+        "startedAtMs",
+        "accumulatedSeconds",
+        "notes",
+        "updatedBy",
+        "updatedAt"
+      ]
+    },
+    "ScheduleProgress": {
+      "title": "ScheduleProgress",
+      "description": "Per-partner progress checklist across the 30-day Guarda Municipal de Itaitinga study plan.",
+      "type": "object",
+      "properties": {
+        "partnerKey": {
+          "type": "string",
+          "enum": ["partner1", "partner2"]
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "completedKeys": {
+          "type": "array",
+          "description": "Bounded list (max 90) of topic keys such as '1_especificos', '1_portugues', '1_outra'."
+        },
+        "updatedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["partnerKey", "spaceId", "completedKeys", "updatedBy", "updatedAt"]
+    },
+    "SimuladoAttempt": {
+      "title": "SimuladoAttempt",
+      "description": "Completed 50-question mock exam attempt with weighted score and subject minimums check.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "spaceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "simuladoId": {
+          "type": "integer",
+          "description": "Mock exam ID (1 to 8)."
+        },
+        "partnerKey": {
+          "type": "string",
+          "enum": ["partner1", "partner2"]
+        },
+        "totalCorrect": {
+          "type": "integer"
+        },
+        "totalQuestions": {
+          "type": "integer"
+        },
+        "weightedScore": {
+          "type": "integer"
+        },
+        "maxWeightedScore": {
+          "type": "integer"
+        },
+        "passedMinimums": {
+          "type": "boolean"
+        },
+        "especificosCorrect": {
+          "type": "integer"
+        },
+        "portuguesCorrect": {
+          "type": "integer"
+        },
+        "logicaCorrect": {
+          "type": "integer"
+        },
+        "informaticaCorrect": {
+          "type": "integer"
+        },
+        "itaitingaCorrect": {
+          "type": "integer"
+        },
+        "durationSeconds": {
+          "type": "integer"
+        },
+        "dateKey": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "answers": {
+          "type": "array",
+          "description": "Fixed 50-element integer array (-1 for unanswered, 0-4 for selected alternative)."
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "spaceId",
+        "simuladoId",
+        "partnerKey",
+        "totalCorrect",
+        "totalQuestions",
+        "weightedScore",
+        "maxWeightedScore",
+        "passedMinimums",
+        "especificosCorrect",
+        "portuguesCorrect",
+        "logicaCorrect",
+        "informaticaCorrect",
+        "itaitingaCorrect",
+        "durationSeconds",
+        "dateKey",
+        "answers",
+        "createdBy",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private authenticated user settings and active space pointer."
+    },
+    "/spaces/{spaceId}": {
+      "schema": { "$ref": "#/entities/StudySpace" },
+      "description": "Shared study space belonging to a couple (ownerUid and optional partnerUid)."
+    },
+    "/invites/{inviteCode}": {
+      "schema": { "$ref": "#/entities/InviteCode" },
+      "description": "Get-only invite lookup document enabling the partner to join a space."
+    },
+    "/spaces/{spaceId}/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/Subject" },
+      "description": "Subjects registered inside the shared study space."
+    },
+    "/spaces/{spaceId}/sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/StudySession" },
+      "description": "Logged study sessions for partner1 and partner2."
+    },
+    "/spaces/{spaceId}/activeTimers/{partnerKey}": {
+      "schema": { "$ref": "#/entities/ActiveTimer" },
+      "description": "Live stopwatch/Pomodoro timer state for partner1 and partner2."
+    },
+    "/spaces/{spaceId}/scheduleProgress/{partnerKey}": {
+      "schema": { "$ref": "#/entities/ScheduleProgress" },
+      "description": "Synced 30-day study schedule topic completion for each partner."
+    },
+    "/spaces/{spaceId}/simuladoAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/SimuladoAttempt" },
+      "description": "Completed mock exam attempts and answers for review and comparison."
+    }
+  }
+}
